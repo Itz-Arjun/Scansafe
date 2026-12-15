@@ -1,0 +1,58 @@
+[
+  {
+    "id": "prod-1794925096994-7b9zl",
+    "manufacturerId": "usr-1794925095837-eomu3",
+    "manufacturerName": "Global Audio Dynamics Ltd",
+    "name": "ScanSafe Studio Monitor One",
+    "category": "Electronics",
+    "sku": "SS-MONO-01",
+    "description": "Single reference monitor test unit",
+    "batchId": "BATCH-SINGLE",
+    "manufacturingDate": "2026-11-17",
+    "warrantyMonths": 24,
+    "quantity": 1,
+    "createdAt": "2026-11-17T14:18:16.994Z"
+  },
+  {
+    "id": "prod-1794925097145-rhu6f",
+    "manufacturerId": "usr-1794925095837-eomu3",
+    "manufacturerName": "Global Audio Dynamics Ltd",
+    "name": "Apex Pro ANC Headset ⚡ \"Limited Edition\" & Hi-Res <Studio Edition>",
+    "category": "Electronics",
+    "sku": "APX-ANC900",
+    "description": "Flagship studio monitor headphones with active hybrid noise cancellation.",
+    "batchId": "B2026-ALPHA",
+    "manufacturingDate": "2026-11-17",
+    "warrantyMonths": 18,
+    "quantity": 5,
+    "createdAt": "2026-11-17T14:18:17.145Z"
+  },
+  {
+    "id": "prod-1794925097352-si7mx",
+    "manufacturerId": "usr-1794925095837-eomu3",
+    "manufacturerName": "Global Audio Dynamics Ltd",
+    "name": "Industrial Smart Tracker Beacon",
+    "category": "Accessories",
+    "sku": "TRK-IND-100",
+    "description": "Bulk high-capacity tracking beacon units",
+    "batchId": "BATCH-CENTURY",
+    "manufacturingDate": "2026-11-17",
+    "warrantyMonths": 12,
+    "quantity": 100,
+    "createdAt": "2026-11-17T14:18:17.352Z"
+  },
+  {
+    "id": "prod-1794925099506-zn5b1",
+    "manufacturerId": "usr-1794925095837-eomu3",
+    "manufacturerName": "Global Audio Dynamics Ltd",
+    "name": "XSS Test Product <script>alert(\"XSS\")</script><img src=x onerror=alert(1)>",
+    "category": "Electronics",
+    "sku": "XSS-TEST-99",
+    "description": "<script>alert(\"XSS\")</script><img src=x onerror=alert(1)>",
+    "batchId": "BATCH-XSS",
+    "manufacturingDate": "2026-11-17",
+    "warrantyMonths": 12,
+    "quantity": 1,
+    "createdAt": "2026-11-17T14:18:19.506Z"
+  }
+]

@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ScanSafe — Project Overview & Comprehensive Guide</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 18mm 16mm 18mm 16mm;
+      @bottom-right {
+        content: counter(page);
+      }
+    }
+    body {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      color: #1E293B;
+      background: #FFFFFF;
+      line-height: 1.6;
+      font-size: 11pt;
+      margin: 0;
+      padding: 0;
+    }
+    h1, h2, h3, h4 {
+      color: #0F172A;
+      margin-top: 1.4rem;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+    h1 {
+      font-size: 22pt;
+      color: #1E2022;
+      border-bottom: 3px solid #84CC16;
+      padding-bottom: 8px;
+      margin-top: 0;
+    }
+    h2 {
+      font-size: 15pt;
+      color: #166534;
+      border-bottom: 1px solid #E2E8F0;
+      padding-bottom: 4px;
+      page-break-after: avoid;
+    }
+    h3 {
+      font-size: 12.5pt;
+      color: #0369A1;
+      page-break-after: avoid;
+    }
+    p {
+      margin: 0.4rem 0 0.8rem 0;
+    }
+    .hero-box {
+      background: #F8FAFC;
+      border: 1px solid #E2E8F0;
+      border-left: 5px solid #84CC16;
+      padding: 14px 18px;
+      border-radius: 6px;
+      margin-bottom: 20px;
+    }
+    .hero-box p {
+      margin: 4px 0;
+    }
+    .tagline {
+      font-size: 13pt;
+      font-weight: 600;
+      color: #334155;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0 20px 0;
+      font-size: 10pt;
+      page-break-inside: avoid;
+    }
+    th, td {
+      border: 1px solid #CBD5E1;
+      padding: 8px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background-color: #F1F5F9;
+      color: #0F172A;
+      font-weight: 700;
+    }
+    tr:nth-child(even) td {
+      background-color: #F8FAFC;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-size: 8.5pt;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .badge-mfg { background: #DCFCE7; color: #166534; }
+    .badge-ret { background: #E0F2FE; color: #0369A1; }
+    .badge-cus { background: #FEF3C7; color: #92400E; }
+    .badge-pub { background: #F3E8FF; color: #6B21A8; }
+    
+    .card {
+      border: 1px solid #E2E8F0;
+      background: #FFFFFF;
+      padding: 12px 16px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+      page-break-inside: avoid;
+    }
+    .flow-step {
+      display: flex;
+      margin-bottom: 12px;
+      page-break-inside: avoid;
+    }
+    .step-number {
+      background: #84CC16;
+      color: #0F172A;
+      font-weight: 800;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 12px;
+      flex-shrink: 0;
+      font-size: 11pt;
+    }
+    .step-body {
+      flex: 1;
+    }
+    .step-title {
+      font-weight: 700;
+      color: #0F172A;
+      font-size: 11.5pt;
+      margin-bottom: 3px;
+    }
+    .highlight {
+      background-color: #FEF9C3;
+      padding: 2px 5px;
+      border-radius: 3px;
+      font-weight: 600;
+    }
+    ul, ol {
+      margin: 0.4rem 0 0.8rem 1.2rem;
+      padding: 0;
+    }
+    li {
+      margin-bottom: 4px;
+    }
+    .page-break {
+      page-break-before: always;
+    }
+    .footer-note {
+      font-size: 9pt;
+      color: #64748B;
+      text-align: center;
+      margin-top: 30px;
+      border-top: 1px solid #E2E8F0;
+      padding-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <h1>🛡️ SCANSAFE — Complete Project Guide</h1>
+  <div class="hero-box">
+    <div class="tagline">QR-Based Product Authentication, Traceability & Ownership Management System</div>
+    <p><strong>A Non-Technical, Executive & Comprehensive Overview:</strong> What this project is, why it was built, how real users interact with it, and what problem it solves in everyday life.</p>
+  </div>
+
+  <!-- SECTION 1 -->
+  <h2>1. What Is This Project? (In Simple Words)</h2>
+  <p>
+    Imagine you buy an expensive pair of branded headphones, skin care cosmetics, or electronics. How do you know for sure that it is <strong>100% genuine</strong> and not a cheap duplicate or counterfeit copy made in an unauthorized factory?
+  </p>
+  <p>
+    <strong>ScanSafe</strong> is an anti-counterfeit trust platform. It gives <strong>every single physical product unit a unique, digital identity</strong> via a tamper-proof QR code.
+  </p>
+  <p>
+    Just like every citizen has a unique passport number that cannot be faked, each physical box produced has its own cryptographic fingerprint. Anyone with a smartphone can scan the code to instantly see:
+  </p>
+  <ul>
+    <li>Who manufactured it, when, and in which batch.</li>
+    <li>Which authorized store or retail shop received and stocked it.</li>
+    <li>Who currently owns it, whether the official warranty is active, and the full history of previous owners.</li>
+  </ul>
+
+  <!-- SECTION 2 -->
+  <h2>2. Why Was ScanSafe Built? (The Big Real-World Problem)</h2>
+  <div class="card">
+    <h3 style="margin-top: 0;">The Counterfeit Crisis</h3>
+    <p>
+      Counterfeiting is a multi-billion dollar global issue affecting pharmaceuticals, electronics, luxury fashion, and auto parts. Traditional barcodes and simple serial numbers fail because:
+    </p>
+    <ol>
+      <li><strong>Standard Barcodes are easy to photocopy:</strong> Anyone with a phone can take a picture of a regular barcode, print 1,000 stickers, and stick them onto fake boxes.</li>
+      <li><strong>No Supply Chain Visibility:</strong> Customers have no way to verify whether the shop selling the item actually received it from the official manufacturer.</li>
+      <li><strong>Broken Warranty & Second-Hand Sales:</strong> When buying used gadgets or luxury goods, paper receipts are easily lost or forged. There is no proof of authentic ownership transfer.</li>
+    </ol>
+    <p><strong>ScanSafe solves all three issues without requiring expensive AI, machine learning, or complex hardware.</strong></p>
+  </div>
+
+  <!-- SECTION 3 -->
+  <h2>3. The Core Concept: How It Works From Factory to Customer</h2>
+  <p>The life of a product travels across three main actors in a clean, sequential pipeline:</p>
+
+  <div class="flow-step">
+    <div class="step-number">1</div>
+    <div class="step-body">
+      <div class="step-title">Stage 1: Manufacturer Registers & Generates QR Codes</div>
+      <p>
+        The factory enters product details (Name, Model SKU, Batch ID, Manufacturing Date, Warranty Months, Quantity). For each individual piece (e.g., 50 units), the system generates <strong>50 distinct, mathematically signed QR codes</strong>. These codes are printed and pasted onto the packaging.
+      </p>
+    </div>
+  </div>
+
+  <div class="flow-step">
+    <div class="step-number">2</div>
+    <div class="step-body">
+      <div class="step-title">Stage 2: Retailer Scans & Stocks Product</div>
+      <p>
+        When the shipment arrives at a retail store, the store manager logs in and scans the QR codes using their camera or an image file. The retailer records their shop name, address, purchase price, selling price, and received date. The product is now officially marked as <strong>"In Retail Inventory"</strong>.
+      </p>
+    </div>
+  </div>
+
+  <div class="flow-step">
+    <div class="step-number">3</div>
+    <div class="step-body">
+      <div class="step-title">Stage 3: Customer Verifies & Claims Ownership</div>
+      <p>
+        A customer buys the item. Before opening the seal, they scan the QR code to verify it is genuine. After purchasing, they register ownership under their account. This locks their warranty and records them as the certified owner.
+      </p>
+    </div>
+  </div>
+
+  <div class="flow-step">
+    <div class="step-number">4</div>
+    <div class="step-body">
+      <div class="step-title">Stage 4: Safe Second-Hand Ownership Transfer</div>
+      <p>
+        If the customer later sells or gifts the item to a friend, they can transfer the digital ownership through their dashboard. The blockchain-style ledger permanently logs the chain of custody (e.g., <em>Factory ➔ Retailer ➔ Alice ➔ Bob</em>) without ever deleting previous records.
+      </p>
+    </div>
+  </div>
+
+  <div class="page-break"></div>
+
+  <!-- SECTION 4 -->
+  <h2>4. User Roles & How Each Login Interacts With the System</h2>
+  <p>ScanSafe features one unified login page with role-based dashboard redirection for 3 distinct user roles plus public guest access:</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 22%;">Role</th>
+        <th style="width: 38%;">What They See & Do (Features)</th>
+        <th style="width: 40%;">Why It Matters To Them</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>
+          <span class="badge badge-mfg">Manufacturer</span><br>
+          <em>e.g. Factory Admin</em>
+        </td>
+        <td>
+          <ul>
+            <li>Dashboard showing total products, batches & units.</li>
+            <li>Register new products with custom quantity (1-500).</li>
+            <li>Auto-generate unique cryptographic QR codes.</li>
+            <li>Download high-res QR codes individually or as a ZIP archive for factory labeling.</li>
+            <li>Real-time Counterfeit Alerts (if multiple scans occur in abnormal locations).</li>
+          </ul>
+        </td>
+        <td>Protects brand reputation, stops illicit copycats, and maintains centralized inventory control.</td>
+      </tr>
+      <tr>
+        <td>
+          <span class="badge badge-ret">Retailer</span><br>
+          <em>e.g. Shop Manager</em>
+        </td>
+        <td>
+          <ul>
+            <li>Camera & File Explorer QR scanner.</li>
+            <li>Instantly verify incoming shipments from manufacturers.</li>
+            <li>Record inventory details (Purchase date, shop address, selling price).</li>
+            <li>Access historical Retail Distribution Ledger.</li>
+          </ul>
+        </td>
+        <td>Guarantees that their stock is authentic, proves to customers they are an authorized seller, and tracks incoming stock dates.</td>
+      </tr>
+      <tr>
+        <td>
+          <span class="badge badge-cus">Customer</span><br>
+          <em>e.g. End Buyer</em>
+        </td>
+        <td>
+          <ul>
+            <li>Personal <strong>Ownership Vault</strong> with all purchased products.</li>
+            <li>Claim ownership of a verified product.</li>
+            <li>Track live official warranty expiration dates.</li>
+            <li>One-click secure <strong>Ownership Transfer</strong> to another customer email.</li>
+            <li>View complete chronological ownership history.</li>
+          </ul>
+        </td>
+        <td>Guaranteed peace of mind, paperless digital warranty, and higher resale value in second-hand markets because provenance is verifiable.</td>
+      </tr>
+      <tr>
+        <td>
+          <span class="badge badge-pub">Public Visitor</span><br>
+          <em>No Login Required</em>
+        </td>
+        <td>
+          <ul>
+            <li>Open "Verify Product" page directly from the homepage.</li>
+            <li>Scan via Camera or browse an image file.</li>
+            <li>See verified manufacturer specs, retail distribution status, and immutable lifecycle timeline.</li>
+            <li><em>Privacy Protection:</em> Customer personal identity is shielded from public viewers.</li>
+          </ul>
+        </td>
+        <td>Anyone on the street or in a shopping mall can verify an item in 3 seconds before spending their money.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- SECTION 5 -->
+  <h2>5. How the Different Logins Interact: A Real-Life Example</h2>
+  <div class="card">
+    <h3 style="margin-top: 0; color: #166534;">Scenario: Selling "TechVault ProBud X1 Earbuds"</h3>
+    <ol>
+      <li>
+        <strong>Manufacturer (admin@techvault.com):</strong> Registers 5 units of <em>TechVault ProBud X1</em>. The system creates unique serials: <code>...-0001</code> to <code>...-0005</code> with distinct QR codes.
+      </li>
+      <li>
+        <strong>Retailer (store@quickmart.in):</strong> Receives shipment at QuickMart Electronics in Mumbai. The manager scans Unit <code>0001</code>, enters buy price (₹2,800), sell price (₹3,499), and stock date (Nov 1). The ledger updates Unit <code>0001</code> to <strong>"In Retail"</strong>.
+      </li>
+      <li>
+        <strong>Customer 1 (riya.sharma@gmail.com):</strong> Riya walks into QuickMart, scans the QR code on the box, confirms it is authentic, and buys it. In her Customer Vault, she clicks <strong>"Register Ownership Now"</strong>. Unit <code>0001</code> is now officially registered to Riya.
+      </li>
+      <li>
+        <strong>Customer 2 (arjun.mehta@gmail.com):</strong> Two weeks later, Riya gifts the earbuds to Arjun for his birthday. In her dashboard, Riya enters <code>arjun.mehta@gmail.com</code> and confirms the transfer.
+      </li>
+      <li>
+        <strong>Public Verification:</strong> If anyone scans that QR code now, the system shows:
+        <br>
+        <em>Manufactured: Oct 1 (TechVault) ➔ Stocked: Nov 1 (QuickMart Mumbai) ➔ Ownership History: Riya Sharma ➔ Arjun Mehta.</em>
+      </li>
+    </ol>
+  </div>
+
+  <div class="page-break"></div>
+
+  <!-- SECTION 6 -->
+  <h2>6. Key Technical Innovations (Explained Non-Technically)</h2>
+
+  <div class="flow-step">
+    <div class="step-number" style="background:#0EA5E9; color:#FFF;">A</div>
+    <div class="step-body">
+      <div class="step-title">1. Why Can't Fraudsters Copy or Clone the QR Code?</div>
+      <p>
+        Every QR code contains a hidden mathematical seal (called an <strong>HMAC cryptographic signature</strong>). If someone tries to modify the serial number or product name in the code, the mathematical seal breaks, and the scanner immediately flashes <span class="highlight" style="background:#FEE2E2; color:#991B1B;">INVALID / COUNTERFEIT</span>.
+      </p>
+    </div>
+  </div>
+
+  <div class="flow-step">
+    <div class="step-number" style="background:#0EA5E9; color:#FFF;">B</div>
+    <div class="step-body">
+      <div class="step-title">2. Blockchain Audit Trail (Immutable Ledger)</div>
+      <p>
+        Every time a product is created, stocked, scanned, or transferred, a tamper-proof block is added to a local hash chain. Just like pages in an official sealed government ledger, once an entry is written, no user can edit or delete historical records.
+      </p>
+    </div>
+  </div>
+
+  <div class="flow-step">
+    <div class="step-number" style="background:#0EA5E9; color:#FFF;">C</div>
+    <div class="step-body">
+      <div class="step-title">3. Intelligent Anti-Fraud Heuristics</div>
+      <p>
+        If someone photocopies a genuine QR code and places it on 50 fake boxes across Delhi, Mumbai, and Bangalore simultaneously, the system notices that the same item was scanned multiple times in impossible timeframes and triggers a <strong>Fraud Warning</strong> to both the buyer and manufacturer.
+      </p>
+    </div>
+  </div>
+
+  <div class="flow-step">
+    <div class="step-number" style="background:#0EA5E9; color:#FFF;">D</div>
+    <div class="step-body">
+      <div class="step-title">4. Flexible Scanning (Live Camera + File Explorer Upload)</div>
+      <p>
+        Users can scan using their device's webcam/phone camera OR upload saved screenshots, photo captures, and image files directly from their local file explorer.
+      </p>
+    </div>
+  </div>
+
+  <!-- SECTION 7 -->
+  <h2>7. Summary of Ready-to-Use Demo Accounts</h2>
+  <p>To demonstrate the project in presentations or college evaluations, use the following pre-loaded accounts (Password for all: <strong><code>Demo@1234</code></strong>):</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Role</th>
+        <th>Account Email</th>
+        <th>Organization / Person</th>
+        <th>Recommended Demo Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Manufacturer (Set A)</strong></td>
+        <td><code>admin@techvault.com</code></td>
+        <td>TechVault Electronics</td>
+        <td>Show registered products, generate a new batch, download bulk QR ZIP.</td>
+      </tr>
+      <tr>
+        <td><strong>Retailer (Set A)</strong></td>
+        <td><code>store@quickmart.in</code></td>
+        <td>QuickMart Electronics</td>
+        <td>Scan an unstocked QR unit, enter received price and stock date.</td>
+      </tr>
+      <tr>
+        <td><strong>Customer (Set A)</strong></td>
+        <td><code>riya.sharma@gmail.com</code></td>
+        <td>Riya Sharma</td>
+        <td>View owned vault, show active warranty, initiate ownership transfer.</td>
+      </tr>
+      <tr>
+        <td><strong>Customer (Set A)</strong></td>
+        <td><code>arjun.mehta@gmail.com</code></td>
+        <td>Arjun Mehta</td>
+        <td>Accept transferred product, inspect complete chain of custody.</td>
+      </tr>
+      <tr>
+        <td><strong>Public User</strong></td>
+        <td><em>No login</em></td>
+        <td>Any consumer</td>
+        <td>Go to Homepage ➔ "Verify Product" ➔ Scan QR to see full supply chain timeline.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- SECTION 8 -->
+  <h2>8. Conclusion & Academic Value</h2>
+  <p>
+    ScanSafe is a complete, production-grade demonstration of how modern web architecture, cryptographic validation, and role-based access control can effectively eliminate counterfeits in physical retail without relying on complex, unexplainable artificial intelligence.
+  </p>
+  <p>
+    It bridges trust between factories, retailers, and everyday customers in a simple, elegant, and secure manner.
+  </p>
+
+  <div class="footer-note">
+    ScanSafe Project Documentation &copy; 2026 &bull; QR-Based Authentication, Traceability and Ownership Management System
+  </div>
+
+</body>
+</html>

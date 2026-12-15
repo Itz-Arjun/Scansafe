@@ -1,0 +1,186 @@
+[
+  {
+    "id": "usr-1794839015513-e6t17",
+    "fullName": "Apex Tech Audio Ltd",
+    "email": "mfg_unit_1794839015392@apextech.com",
+    "passwordHash": "$2a$10$HunzTEHUArzHhDU9TlIvCOSGmmRaJbqN0LoSEXEC8ub.IbmUzgo.S",
+    "role": "manufacturer",
+    "createdAt": "2026-11-16T14:23:35.513Z"
+  },
+  {
+    "id": "usr-1794925095837-eomu3",
+    "fullName": "Global Audio Dynamics Ltd",
+    "email": "mfg_1794925095708@audio-dynamics.com",
+    "passwordHash": "$2a$10$CArzkycjj6jvMSu2ttOVj.DjAHVuiF8XEi.PXQy9X8KLKJnL.Qtx.",
+    "role": "manufacturer",
+    "createdAt": "2026-11-17T14:18:15.838Z"
+  },
+  {
+    "id": "usr-1794925096161-8f02n",
+    "fullName": "Central Electronics Hub",
+    "email": "retailer_1794925095982@centralhub.com",
+    "passwordHash": "$2a$10$wveL.tOAB8MegsVLG25dO.hJutzZuZ46sXKGL8tTkc0MfYIOtFr0q",
+    "role": "retailer",
+    "shopName": "Central Electronics Retail Emporium",
+    "phone": "+91 98765 43210",
+    "shopAddress": "Unit 44, Tech Commercial Center, Metro City",
+    "createdAt": "2026-11-17T14:18:16.161Z"
+  },
+  {
+    "id": "usr-1794925096336-35enm",
+    "fullName": "Alice Walker",
+    "email": "alice_1794925096174@customer.com",
+    "passwordHash": "$2a$10$PL4e7oGZMBn5pgD6pbuU4uai80ZumukpI7eCq0een8yVDgeie3Y9.",
+    "role": "customer",
+    "createdAt": "2026-11-17T14:18:16.336Z"
+  },
+  {
+    "id": "usr-1794925096475-b8ys8",
+    "fullName": "Bob Martinez",
+    "email": "bob_1794925096174@customer.com",
+    "passwordHash": "$2a$10$LZie6WToNwQ90.YOBuXtnuxVyCVKwjuM.ToirCCiGcYjAscs06pJi",
+    "role": "customer",
+    "createdAt": "2026-11-17T14:18:16.475Z"
+  },
+  {
+    "id": "usr-1794925096625-pyep8",
+    "fullName": "Carol Danvers",
+    "email": "carol_1794925096174@customer.com",
+    "passwordHash": "$2a$10$GM.ZwA9P07FuNMoldK5IMegDIa5OvAcIkIaw8gIcKYcRWD7LSeOQe",
+    "role": "customer",
+    "createdAt": "2026-11-17T14:18:16.625Z"
+  },
+  {
+    "id": "usr-1795615415822-twvd",
+    "role": "manufacturer",
+    "fullName": "TechVault Electronics",
+    "email": "admin@techvault.com",
+    "companyName": "TechVault Electronics Pvt. Ltd.",
+    "registrationNumber": "MFG-TV-2024-001",
+    "address": "12 Innovation Park, Bengaluru 560001",
+    "phone": "+91-9876543210",
+    "password": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm",
+    "createdAt": "2026-11-25T14:03:35.849Z",
+    "passwordHash": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm"
+  },
+  {
+    "id": "usr-1795615415823-z8kn",
+    "role": "retailer",
+    "fullName": "QuickMart Electronics",
+    "email": "store@quickmart.in",
+    "shopName": "QuickMart Electronics",
+    "shopAddress": "Shop 7, Linking Road, Mumbai 400050",
+    "phone": "+91-9123456789",
+    "password": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm",
+    "createdAt": "2026-11-25T14:03:35.849Z",
+    "passwordHash": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm"
+  },
+  {
+    "id": "usr-1795615415824-fdjr",
+    "role": "customer",
+    "fullName": "Riya Sharma",
+    "email": "riya.sharma@gmail.com",
+    "phone": "+91-9000111222",
+    "password": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm",
+    "createdAt": "2026-11-25T14:03:35.849Z",
+    "passwordHash": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm"
+  },
+  {
+    "id": "usr-1795615415825-npgd",
+    "role": "customer",
+    "fullName": "Arjun Mehta",
+    "email": "arjun.mehta@gmail.com",
+    "phone": "+91-9000333444",
+    "password": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm",
+    "createdAt": "2026-11-25T14:03:35.849Z",
+    "passwordHash": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm"
+  },
+  {
+    "id": "usr-1795615415826-g3zu",
+    "role": "manufacturer",
+    "fullName": "NovaBrand Industries",
+    "email": "ops@novabrand.com",
+    "companyName": "NovaBrand Industries Ltd.",
+    "registrationNumber": "MFG-NB-2024-002",
+    "address": "45 Trade Zone, Pune 411001",
+    "phone": "+91-9988776655",
+    "password": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm",
+    "createdAt": "2026-11-25T14:03:35.849Z",
+    "passwordHash": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm"
+  },
+  {
+    "id": "usr-1795615415827-ymcg",
+    "role": "retailer",
+    "fullName": "TechZone Retail",
+    "email": "sales@techzoneretail.com",
+    "shopName": "TechZone Retail Hub",
+    "shopAddress": "Plot 22, Cyber City, Gurugram 122002",
+    "phone": "+91-9811223344",
+    "password": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm",
+    "createdAt": "2026-11-25T14:03:35.849Z",
+    "passwordHash": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm"
+  },
+  {
+    "id": "usr-1795615415828-nf50",
+    "role": "customer",
+    "fullName": "Sofia Reyes",
+    "email": "sofia.reyes@outlook.com",
+    "phone": "+91-9700500600",
+    "password": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm",
+    "createdAt": "2026-11-25T14:03:35.849Z",
+    "passwordHash": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm"
+  },
+  {
+    "id": "usr-1795615415829-lecc",
+    "role": "customer",
+    "fullName": "Marco Costa",
+    "email": "marco.costa@yahoo.com",
+    "phone": "+91-9700700800",
+    "password": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm",
+    "createdAt": "2026-11-25T14:03:35.849Z",
+    "passwordHash": "$2a$10$79S6ETVkVzGvSXOlfSg84e9pKyRQccN1cHEffaIuX.4MBQPwN58Fm"
+  },
+  {
+    "id": "usr-1795877357293-k0lrv",
+    "fullName": "Global Audio Dynamics Ltd",
+    "email": "mfg_1795877357179@audio-dynamics.com",
+    "passwordHash": "$2a$10$DFwd7NoxT4LJN9ndU58b4enCot33dvaWKDRbIhbOzYrciiHT6BU4O",
+    "role": "manufacturer",
+    "createdAt": "2026-11-28T14:49:17.293Z"
+  },
+  {
+    "id": "usr-1795877357492-m5e4g",
+    "fullName": "Central Electronics Hub",
+    "email": "retailer_1795877357403@centralhub.com",
+    "passwordHash": "$2a$10$3NyUcfdbDIRZM23HWkjbzOnCx8k4uh9nnw1qUg1iiAI/7Y4qfkAre",
+    "role": "retailer",
+    "shopName": "Central Electronics Retail Emporium",
+    "phone": "+91 98765 43210",
+    "shopAddress": "Unit 44, Tech Commercial Center, Metro City",
+    "createdAt": "2026-11-28T14:49:17.492Z"
+  },
+  {
+    "id": "usr-1795877357602-ntaq2",
+    "fullName": "Alice Walker",
+    "email": "alice_1795877357503@customer.com",
+    "passwordHash": "$2a$10$NvptGCG3AF2mkd/CpGScEeIwSVmhMBl1G6X2rfcBxzSdihY9DLPVO",
+    "role": "customer",
+    "createdAt": "2026-11-28T14:49:17.602Z"
+  },
+  {
+    "id": "usr-1795877357695-j7nf5",
+    "fullName": "Bob Martinez",
+    "email": "bob_1795877357503@customer.com",
+    "passwordHash": "$2a$10$s59U4LVIiA7UEYlWZz4aFuUssoOt6cmbnI55/5YvAjt6xKzMQyzxK",
+    "role": "customer",
+    "createdAt": "2026-11-28T14:49:17.695Z"
+  },
+  {
+    "id": "usr-1795877357783-yvv3a",
+    "fullName": "Carol Danvers",
+    "email": "carol_1795877357503@customer.com",
+    "passwordHash": "$2a$10$R7MJtge30EtaCnJPCjpE9.DVnFueju/5jyeJmNMiEKmvnaj7JaLfq",
+    "role": "customer",
+    "createdAt": "2026-11-28T14:49:17.783Z"
+  }
+]

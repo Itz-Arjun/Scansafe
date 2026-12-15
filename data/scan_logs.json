@@ -1,0 +1,635 @@
+[
+  {
+    "id": "scan-1794925099094-y62s1",
+    "unitId": "unit-1794925097154-1-oda6",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxNTQtMS1vZGE2IiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAxIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.b97404f80add8518c964eac234389e5ebaf1d95b92a8e4099a34c40348d5236f",
+    "scannedAt": "2026-11-17T14:18:19.094Z",
+    "role": "retailer",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "location": "Downtown Tech Outlet",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1794925099162-rc3j8",
+    "unitId": "unit-1794925097154-1-oda6",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxNTQtMS1vZGE2IiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAxIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.b97404f80add8518c964eac234389e5ebaf1d95b92a8e4099a34c40348d5236f",
+    "scannedAt": "2026-11-17T14:18:19.162Z",
+    "role": "customer",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1794925099207-hla2f",
+    "unitId": "unit-1794925097154-1-oda6",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxNTQtMS1vZGE2IiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAxIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.b97404f80add8518c964eac234389e5ebaf1d95b92a8e4099a34c40348d5236f",
+    "scannedAt": "2026-11-17T14:18:19.207Z",
+    "role": "customer",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1794925099295-jw7ub",
+    "unitId": "unit-1794925097154-1-oda6",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxNTQtMS1vZGE2IiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAxIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.b97404f80add8518c964eac234389e5ebaf1d95b92a8e4099a34c40348d5236f",
+    "scannedAt": "2026-11-17T14:18:19.295Z",
+    "role": "public",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1794925099315-xf5tq",
+    "unitId": "unit-1794925097154-1-oda6",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxNTQtMS1vZGE2IiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAxIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.b97404f80add8518c964eac234389e5ebaf1d95b92a8e4099a34c40348d5236f",
+    "scannedAt": "2026-11-17T14:18:19.315Z",
+    "role": "public",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1794925099335-gpt73",
+    "unitId": "unit-1794925097154-1-oda6",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxNTQtMS1vZGE2IiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAxIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.b97404f80add8518c964eac234389e5ebaf1d95b92a8e4099a34c40348d5236f",
+    "scannedAt": "2026-11-17T14:18:19.335Z",
+    "role": "public",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1794925099354-yzj1k",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxNTQtMS1vZGE2IiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAxIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.b97404f80add8518c964eac234389e5ebaf1d95b92a8e4099a34c40348d5236a",
+    "scannedAt": "2026-11-17T14:18:19.354Z",
+    "role": "public",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "isSuspicious": true,
+    "suspicionReason": "Public scan signature failure: Cryptographic signature mismatch. Token is counterfeit or modified."
+  },
+  {
+    "id": "scan-1794925099360-6xwhu",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxNTQtMS1vZGE2IiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiRk9SR0VELVNFUklBTC05OTk5OSIsImJhdGNoSWQiOiJCMjAyNi1BTFBIQSIsImNyZWF0ZWRBdCI6IjIwMjYtMTEtMTdUMTQ6MTg6MTcuMTU0WiJ9.b97404f80add8518c964eac234389e5ebaf1d95b92a8e4099a34c40348d5236f",
+    "scannedAt": "2026-11-17T14:18:19.360Z",
+    "role": "public",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "isSuspicious": true,
+    "suspicionReason": "Public scan signature failure: Cryptographic signature mismatch. Token is counterfeit or modified."
+  },
+  {
+    "id": "scan-1794925099366-ndg31",
+    "unitId": "unit-1794925097188-2-sr13",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxODgtMi1zcjEzIiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAyIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.f46f1fc8d6f0380ca12103358c71159369c3b66f2bc36961bae5e7cc6c559eb0",
+    "scannedAt": "2026-11-17T14:18:19.366Z",
+    "role": "public",
+    "ipAddress": "198.51.100.42",
+    "location": "Automated Bot Network",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1794925099381-lhknd",
+    "unitId": "unit-1794925097188-2-sr13",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxODgtMi1zcjEzIiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAyIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.f46f1fc8d6f0380ca12103358c71159369c3b66f2bc36961bae5e7cc6c559eb0",
+    "scannedAt": "2026-11-17T14:18:19.381Z",
+    "role": "public",
+    "ipAddress": "198.51.100.42",
+    "location": "Automated Bot Network",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1794925099392-nu9cv",
+    "unitId": "unit-1794925097188-2-sr13",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxODgtMi1zcjEzIiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAyIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.f46f1fc8d6f0380ca12103358c71159369c3b66f2bc36961bae5e7cc6c559eb0",
+    "scannedAt": "2026-11-17T14:18:19.393Z",
+    "role": "public",
+    "ipAddress": "198.51.100.42",
+    "location": "Automated Bot Network",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1794925099404-ykbum",
+    "unitId": "unit-1794925097188-2-sr13",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxODgtMi1zcjEzIiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAyIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.f46f1fc8d6f0380ca12103358c71159369c3b66f2bc36961bae5e7cc6c559eb0",
+    "scannedAt": "2026-11-17T14:18:19.404Z",
+    "role": "public",
+    "ipAddress": "198.51.100.42",
+    "location": "Automated Bot Network",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1794925099417-zxn8o",
+    "unitId": "unit-1794925097188-2-sr13",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxODgtMi1zcjEzIiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAyIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.f46f1fc8d6f0380ca12103358c71159369c3b66f2bc36961bae5e7cc6c559eb0",
+    "scannedAt": "2026-11-17T14:18:19.417Z",
+    "role": "public",
+    "ipAddress": "198.51.100.42",
+    "location": "Automated Bot Network",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1794925099429-0io7i",
+    "unitId": "unit-1794925097188-2-sr13",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxODgtMi1zcjEzIiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAyIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.f46f1fc8d6f0380ca12103358c71159369c3b66f2bc36961bae5e7cc6c559eb0",
+    "scannedAt": "2026-11-17T14:18:19.429Z",
+    "role": "public",
+    "ipAddress": "198.51.100.42",
+    "location": "Automated Bot Network",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1794925099441-zrcf5",
+    "unitId": "unit-1794925097188-2-sr13",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxODgtMi1zcjEzIiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAyIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.f46f1fc8d6f0380ca12103358c71159369c3b66f2bc36961bae5e7cc6c559eb0",
+    "scannedAt": "2026-11-17T14:18:19.441Z",
+    "role": "public",
+    "ipAddress": "198.51.100.42",
+    "location": "Automated Bot Network",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1794925099456-0jraa",
+    "unitId": "unit-1794925097220-3-rfm4",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcyMjAtMy1yZm00IiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAzIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.2d5f37649ea5ece46492f528f574f72b0b215b692cb9fecaabaa72004a51bc1a",
+    "scannedAt": "2026-11-17T14:18:19.456Z",
+    "role": "public",
+    "location": "Tokyo, Japan",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1794925099469-baxq6",
+    "unitId": "unit-1794925097220-3-rfm4",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcyMjAtMy1yZm00IiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAzIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.2d5f37649ea5ece46492f528f574f72b0b215b692cb9fecaabaa72004a51bc1a",
+    "scannedAt": "2026-11-17T14:18:19.469Z",
+    "role": "public",
+    "location": "London, UK",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795615415884-hk4x",
+    "unitId": "unit-1795615415834-8s36",
+    "productId": "prod-1795615415830-qub2",
+    "scannedBy": "public",
+    "result": "authentic",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "Demo-Seeder/1.0",
+    "location": "Demo Location",
+    "timestamp": "2026-11-25T14:03:35.849Z"
+  },
+  {
+    "id": "scan-1795615415885-fjs2",
+    "unitId": "unit-1795615415835-gju1",
+    "productId": "prod-1795615415830-qub2",
+    "scannedBy": "public",
+    "result": "authentic",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "Demo-Seeder/1.0",
+    "location": "Demo Location",
+    "timestamp": "2026-11-25T14:03:35.849Z"
+  },
+  {
+    "id": "scan-1795615415886-5j6m",
+    "unitId": "unit-1795615415841-6003",
+    "productId": "prod-1795615415831-zzu1",
+    "scannedBy": "usr-1795615415825-npgd",
+    "result": "authentic",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "Demo-Seeder/1.0",
+    "location": "Demo Location",
+    "timestamp": "2026-11-25T14:03:35.849Z"
+  },
+  {
+    "id": "scan-1795615415887-u9kg",
+    "unitId": "unit-1795615415846-s09p",
+    "productId": "prod-1795615415832-n9ep",
+    "scannedBy": "usr-1795615415828-nf50",
+    "result": "authentic",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "Demo-Seeder/1.0",
+    "location": "Demo Location",
+    "timestamp": "2026-11-25T14:03:35.849Z"
+  },
+  {
+    "id": "scan-1795615415888-pugz",
+    "unitId": "unit-1795615415852-3b32",
+    "productId": "prod-1795615415833-9njg",
+    "scannedBy": "usr-1795615415829-lecc",
+    "result": "authentic",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "Demo-Seeder/1.0",
+    "location": "Demo Location",
+    "timestamp": "2026-11-25T14:03:35.849Z"
+  },
+  {
+    "id": "scan-1795616507554-6tg7j",
+    "unitId": "unit-1795616051710-1-6kvz",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU2MTYwNTE3MTAtMS02a3Z6IiwicHJvZHVjdElkIjoicHJvZC0xNzk1NjE2MDUxNzA0LXVid2U5Iiwic2VyaWFsTnVtYmVyIjoiRUVMLTExMjIzMy0wMDAxIiwiYmF0Y2hJZCI6IjExMjIzMyIsImNyZWF0ZWRBdCI6IjIwMjYtMTEtMjVUMTQ6MTQ6MTEuNzEwWiJ9.9b61a1d1a60acd2b0724d9c4319b0e5410041691aca6afac479052cdfd3f997f",
+    "scannedAt": "2026-11-25T14:21:47.554Z",
+    "role": "customer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795616519957-85gf8",
+    "unitId": "unit-1795616051710-1-6kvz",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU2MTYwNTE3MTAtMS02a3Z6IiwicHJvZHVjdElkIjoicHJvZC0xNzk1NjE2MDUxNzA0LXVid2U5Iiwic2VyaWFsTnVtYmVyIjoiRUVMLTExMjIzMy0wMDAxIiwiYmF0Y2hJZCI6IjExMjIzMyIsImNyZWF0ZWRBdCI6IjIwMjYtMTEtMjVUMTQ6MTQ6MTEuNzEwWiJ9.9b61a1d1a60acd2b0724d9c4319b0e5410041691aca6afac479052cdfd3f997f",
+    "scannedAt": "2026-11-25T14:21:59.957Z",
+    "role": "customer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795616640478-yc0xm",
+    "unitId": "unit-1795616051710-1-6kvz",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU2MTYwNTE3MTAtMS02a3Z6IiwicHJvZHVjdElkIjoicHJvZC0xNzk1NjE2MDUxNzA0LXVid2U5Iiwic2VyaWFsTnVtYmVyIjoiRUVMLTExMjIzMy0wMDAxIiwiYmF0Y2hJZCI6IjExMjIzMyIsImNyZWF0ZWRBdCI6IjIwMjYtMTEtMjVUMTQ6MTQ6MTEuNzEwWiJ9.9b61a1d1a60acd2b0724d9c4319b0e5410041691aca6afac479052cdfd3f997f",
+    "scannedAt": "2026-11-25T14:24:00.478Z",
+    "role": "retailer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795616902890-vkwjx",
+    "unitId": "unit-1795616051787-2-e6ny",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU2MTYwNTE3ODctMi1lNm55IiwicHJvZHVjdElkIjoicHJvZC0xNzk1NjE2MDUxNzA0LXVid2U5Iiwic2VyaWFsTnVtYmVyIjoiRUVMLTExMjIzMy0wMDAyIiwiYmF0Y2hJZCI6IjExMjIzMyIsImNyZWF0ZWRBdCI6IjIwMjYtMTEtMjVUMTQ6MTQ6MTEuNzEwWiJ9.d2039f572060e320de9dcf4f3073a6ea14f0f1efa20d71d18afe914b5594f540",
+    "scannedAt": "2026-11-25T14:28:22.890Z",
+    "role": "customer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795616942824-i14fg",
+    "unitId": "unit-1795616051787-2-e6ny",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU2MTYwNTE3ODctMi1lNm55IiwicHJvZHVjdElkIjoicHJvZC0xNzk1NjE2MDUxNzA0LXVid2U5Iiwic2VyaWFsTnVtYmVyIjoiRUVMLTExMjIzMy0wMDAyIiwiYmF0Y2hJZCI6IjExMjIzMyIsImNyZWF0ZWRBdCI6IjIwMjYtMTEtMjVUMTQ6MTQ6MTEuNzEwWiJ9.d2039f572060e320de9dcf4f3073a6ea14f0f1efa20d71d18afe914b5594f540",
+    "scannedAt": "2026-11-25T14:29:02.824Z",
+    "role": "retailer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795617012061-my5xn",
+    "unitId": "unit-1795616051787-2-e6ny",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU2MTYwNTE3ODctMi1lNm55IiwicHJvZHVjdElkIjoicHJvZC0xNzk1NjE2MDUxNzA0LXVid2U5Iiwic2VyaWFsTnVtYmVyIjoiRUVMLTExMjIzMy0wMDAyIiwiYmF0Y2hJZCI6IjExMjIzMyIsImNyZWF0ZWRBdCI6IjIwMjYtMTEtMjVUMTQ6MTQ6MTEuNzEwWiJ9.d2039f572060e320de9dcf4f3073a6ea14f0f1efa20d71d18afe914b5594f540",
+    "scannedAt": "2026-11-25T14:30:12.061Z",
+    "role": "retailer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795617033773-x1wu8",
+    "unitId": "unit-1795616051787-2-e6ny",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU2MTYwNTE3ODctMi1lNm55IiwicHJvZHVjdElkIjoicHJvZC0xNzk1NjE2MDUxNzA0LXVid2U5Iiwic2VyaWFsTnVtYmVyIjoiRUVMLTExMjIzMy0wMDAyIiwiYmF0Y2hJZCI6IjExMjIzMyIsImNyZWF0ZWRBdCI6IjIwMjYtMTEtMjVUMTQ6MTQ6MTEuNzEwWiJ9.d2039f572060e320de9dcf4f3073a6ea14f0f1efa20d71d18afe914b5594f540",
+    "scannedAt": "2026-11-25T14:30:33.773Z",
+    "role": "customer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795617036202-eqsxb",
+    "unitId": "unit-1795616051787-2-e6ny",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU2MTYwNTE3ODctMi1lNm55IiwicHJvZHVjdElkIjoicHJvZC0xNzk1NjE2MDUxNzA0LXVid2U5Iiwic2VyaWFsTnVtYmVyIjoiRUVMLTExMjIzMy0wMDAyIiwiYmF0Y2hJZCI6IjExMjIzMyIsImNyZWF0ZWRBdCI6IjIwMjYtMTEtMjVUMTQ6MTQ6MTEuNzEwWiJ9.d2039f572060e320de9dcf4f3073a6ea14f0f1efa20d71d18afe914b5594f540",
+    "scannedAt": "2026-11-25T14:30:36.202Z",
+    "role": "customer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795617135467-uiv3n",
+    "unitId": "unit-1795616051710-1-6kvz",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU2MTYwNTE3MTAtMS02a3Z6IiwicHJvZHVjdElkIjoicHJvZC0xNzk1NjE2MDUxNzA0LXVid2U5Iiwic2VyaWFsTnVtYmVyIjoiRUVMLTExMjIzMy0wMDAxIiwiYmF0Y2hJZCI6IjExMjIzMyIsImNyZWF0ZWRBdCI6IjIwMjYtMTEtMjVUMTQ6MTQ6MTEuNzEwWiJ9.9b61a1d1a60acd2b0724d9c4319b0e5410041691aca6afac479052cdfd3f997f",
+    "scannedAt": "2026-11-25T14:32:15.467Z",
+    "role": "public",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795617392976-unf7g",
+    "unitId": "unit-1795616051787-2-e6ny",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU2MTYwNTE3ODctMi1lNm55IiwicHJvZHVjdElkIjoicHJvZC0xNzk1NjE2MDUxNzA0LXVid2U5Iiwic2VyaWFsTnVtYmVyIjoiRUVMLTExMjIzMy0wMDAyIiwiYmF0Y2hJZCI6IjExMjIzMyIsImNyZWF0ZWRBdCI6IjIwMjYtMTEtMjVUMTQ6MTQ6MTEuNzEwWiJ9.d2039f572060e320de9dcf4f3073a6ea14f0f1efa20d71d18afe914b5594f540",
+    "scannedAt": "2026-11-25T14:36:32.976Z",
+    "role": "public",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795876456405-70dsn",
+    "unitId": "unit-1795616051710-1-6kvz",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU2MTYwNTE3MTAtMS02a3Z6IiwicHJvZHVjdElkIjoicHJvZC0xNzk1NjE2MDUxNzA0LXVid2U5Iiwic2VyaWFsTnVtYmVyIjoiRUVMLTExMjIzMy0wMDAxIiwiYmF0Y2hJZCI6IjExMjIzMyIsImNyZWF0ZWRBdCI6IjIwMjYtMTEtMjVUMTQ6MTQ6MTEuNzEwWiJ9.9b61a1d1a60acd2b0724d9c4319b0e5410041691aca6afac479052cdfd3f997f",
+    "scannedAt": "2026-11-28T14:34:16.405Z",
+    "role": "public",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795877360851-lriyo",
+    "unitId": "unit-1795877358085-1-6obp",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgwODUtMS02b2JwIiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAxIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0yOFQxNDo0OToxOC4wODVaIn0.53375ca55ce6951c1586d6e460f33e9aca22830c38f378d2539a02abf085e7f1",
+    "scannedAt": "2026-11-28T14:49:20.851Z",
+    "role": "retailer",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "location": "Downtown Tech Outlet",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795877361083-jkiq0",
+    "unitId": "unit-1795877358085-1-6obp",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgwODUtMS02b2JwIiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAxIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0yOFQxNDo0OToxOC4wODVaIn0.53375ca55ce6951c1586d6e460f33e9aca22830c38f378d2539a02abf085e7f1",
+    "scannedAt": "2026-11-28T14:49:21.083Z",
+    "role": "customer",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795877361224-cdqk4",
+    "unitId": "unit-1795877358085-1-6obp",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgwODUtMS02b2JwIiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAxIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0yOFQxNDo0OToxOC4wODVaIn0.53375ca55ce6951c1586d6e460f33e9aca22830c38f378d2539a02abf085e7f1",
+    "scannedAt": "2026-11-28T14:49:21.224Z",
+    "role": "customer",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795877361548-54o79",
+    "unitId": "unit-1795877358085-1-6obp",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgwODUtMS02b2JwIiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAxIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0yOFQxNDo0OToxOC4wODVaIn0.53375ca55ce6951c1586d6e460f33e9aca22830c38f378d2539a02abf085e7f1",
+    "scannedAt": "2026-11-28T14:49:21.548Z",
+    "role": "public",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795877361621-hgkz9",
+    "unitId": "unit-1795877358085-1-6obp",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgwODUtMS02b2JwIiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAxIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0yOFQxNDo0OToxOC4wODVaIn0.53375ca55ce6951c1586d6e460f33e9aca22830c38f378d2539a02abf085e7f1",
+    "scannedAt": "2026-11-28T14:49:21.621Z",
+    "role": "public",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795877361691-nyqa2",
+    "unitId": "unit-1794925097154-1-oda6",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTQ5MjUwOTcxNTQtMS1vZGE2IiwicHJvZHVjdElkIjoicHJvZC0xNzk0OTI1MDk3MTQ1LXJodTZmIiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAxIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0xN1QxNDoxODoxNy4xNTRaIn0.b97404f80add8518c964eac234389e5ebaf1d95b92a8e4099a34c40348d5236f",
+    "scannedAt": "2026-11-28T14:49:21.691Z",
+    "role": "public",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795877361743-u3b3a",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgwODUtMS02b2JwIiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAxIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0yOFQxNDo0OToxOC4wODVaIn0.53375ca55ce6951c1586d6e460f33e9aca22830c38f378d2539a02abf085e7fa",
+    "scannedAt": "2026-11-28T14:49:21.743Z",
+    "role": "public",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "isSuspicious": true,
+    "suspicionReason": "Public scan signature failure: Cryptographic signature mismatch. Token is counterfeit or modified."
+  },
+  {
+    "id": "scan-1795877361758-24hrw",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgwODUtMS02b2JwIiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiRk9SR0VELVNFUklBTC05OTk5OSIsImJhdGNoSWQiOiJCMjAyNi1BTFBIQSIsImNyZWF0ZWRBdCI6IjIwMjYtMTEtMjhUMTQ6NDk6MTguMDg1WiJ9.53375ca55ce6951c1586d6e460f33e9aca22830c38f378d2539a02abf085e7f1",
+    "scannedAt": "2026-11-28T14:49:21.758Z",
+    "role": "public",
+    "ipAddress": "127.0.0.1",
+    "userAgent": "ScanSafe-QA-Runner/1.0 (Windows NT 10.0; Win64; x64)",
+    "isSuspicious": true,
+    "suspicionReason": "Public scan signature failure: Cryptographic signature mismatch. Token is counterfeit or modified."
+  },
+  {
+    "id": "scan-1795877361772-wpkf4",
+    "unitId": "unit-1795877358109-2-wwzf",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgxMDktMi13d3pmIiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAyIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0yOFQxNDo0OToxOC4wODVaIn0.f86b0f15633bfd36595f8fef12a5962a847fd3390473f3b004920b60860f48dc",
+    "scannedAt": "2026-11-28T14:49:21.772Z",
+    "role": "public",
+    "ipAddress": "198.51.100.42",
+    "location": "Automated Bot Network",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795877361817-yiani",
+    "unitId": "unit-1795877358109-2-wwzf",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgxMDktMi13d3pmIiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAyIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0yOFQxNDo0OToxOC4wODVaIn0.f86b0f15633bfd36595f8fef12a5962a847fd3390473f3b004920b60860f48dc",
+    "scannedAt": "2026-11-28T14:49:21.818Z",
+    "role": "public",
+    "ipAddress": "198.51.100.42",
+    "location": "Automated Bot Network",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795877361868-p40fk",
+    "unitId": "unit-1795877358109-2-wwzf",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgxMDktMi13d3pmIiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAyIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0yOFQxNDo0OToxOC4wODVaIn0.f86b0f15633bfd36595f8fef12a5962a847fd3390473f3b004920b60860f48dc",
+    "scannedAt": "2026-11-28T14:49:21.868Z",
+    "role": "public",
+    "ipAddress": "198.51.100.42",
+    "location": "Automated Bot Network",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795877361909-5nhci",
+    "unitId": "unit-1795877358109-2-wwzf",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgxMDktMi13d3pmIiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAyIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0yOFQxNDo0OToxOC4wODVaIn0.f86b0f15633bfd36595f8fef12a5962a847fd3390473f3b004920b60860f48dc",
+    "scannedAt": "2026-11-28T14:49:21.909Z",
+    "role": "public",
+    "ipAddress": "198.51.100.42",
+    "location": "Automated Bot Network",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795877361950-5ityd",
+    "unitId": "unit-1795877358109-2-wwzf",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgxMDktMi13d3pmIiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAyIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0yOFQxNDo0OToxOC4wODVaIn0.f86b0f15633bfd36595f8fef12a5962a847fd3390473f3b004920b60860f48dc",
+    "scannedAt": "2026-11-28T14:49:21.950Z",
+    "role": "public",
+    "ipAddress": "198.51.100.42",
+    "location": "Automated Bot Network",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795877361993-h6cjq",
+    "unitId": "unit-1795877358109-2-wwzf",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgxMDktMi13d3pmIiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAyIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0yOFQxNDo0OToxOC4wODVaIn0.f86b0f15633bfd36595f8fef12a5962a847fd3390473f3b004920b60860f48dc",
+    "scannedAt": "2026-11-28T14:49:21.993Z",
+    "role": "public",
+    "ipAddress": "198.51.100.42",
+    "location": "Automated Bot Network",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795877362038-v39g5",
+    "unitId": "unit-1795877358109-2-wwzf",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgxMDktMi13d3pmIiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAyIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0yOFQxNDo0OToxOC4wODVaIn0.f86b0f15633bfd36595f8fef12a5962a847fd3390473f3b004920b60860f48dc",
+    "scannedAt": "2026-11-28T14:49:22.038Z",
+    "role": "public",
+    "ipAddress": "198.51.100.42",
+    "location": "Automated Bot Network",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795877362092-ghmyi",
+    "unitId": "unit-1795877358131-3-dd5v",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgxMzEtMy1kZDV2IiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAzIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0yOFQxNDo0OToxOC4wODVaIn0.a33f6e93976d122120060f7dd671bc7f050a45705daf4ab2e29afb799c2af811",
+    "scannedAt": "2026-11-28T14:49:22.092Z",
+    "role": "public",
+    "location": "Tokyo, Japan",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1795877362131-9xm6x",
+    "unitId": "unit-1795877358131-3-dd5v",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTU4NzczNTgxMzEtMy1kZDV2IiwicHJvZHVjdElkIjoicHJvZC0xNzk1ODc3MzU4MDgwLWJ2ZWx0Iiwic2VyaWFsTnVtYmVyIjoiQVBYLUFOQzkwMC1CMjAyNi1BTFBIQS0wMDAzIiwiYmF0Y2hJZCI6IkIyMDI2LUFMUEhBIiwiY3JlYXRlZEF0IjoiMjAyNi0xMS0yOFQxNDo0OToxOC4wODVaIn0.a33f6e93976d122120060f7dd671bc7f050a45705daf4ab2e29afb799c2af811",
+    "scannedAt": "2026-11-28T14:49:22.131Z",
+    "role": "public",
+    "location": "London, UK",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1796312392967-0dwj5",
+    "unitId": "unit-1796312250507-3-to3q",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTYzMTIyNTA1MDctMy10bzNxIiwicHJvZHVjdElkIjoicHJvZC0xNzk2MzEyMjUwMzY2LTBwb20wIiwic2VyaWFsTnVtYmVyIjoiWUhGR0dGLTEyNS0wMDAzIiwiYmF0Y2hJZCI6IjEyNSIsImNyZWF0ZWRBdCI6IjIwMjYtMTItMDNUMTU6Mzc6MzAuMzc2WiJ9.2b3df0357520820196016338f84f6133b03b0a6e8ab70710a363a7a093547bdc",
+    "scannedAt": "2026-12-03T15:39:52.967Z",
+    "role": "retailer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1796312522694-zv06l",
+    "unitId": "unit-1796312250507-3-to3q",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTYzMTIyNTA1MDctMy10bzNxIiwicHJvZHVjdElkIjoicHJvZC0xNzk2MzEyMjUwMzY2LTBwb20wIiwic2VyaWFsTnVtYmVyIjoiWUhGR0dGLTEyNS0wMDAzIiwiYmF0Y2hJZCI6IjEyNSIsImNyZWF0ZWRBdCI6IjIwMjYtMTItMDNUMTU6Mzc6MzAuMzc2WiJ9.2b3df0357520820196016338f84f6133b03b0a6e8ab70710a363a7a093547bdc",
+    "scannedAt": "2026-12-03T15:42:02.694Z",
+    "role": "customer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1796312534482-g8fgd",
+    "unitId": "unit-1796312250507-3-to3q",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTYzMTIyNTA1MDctMy10bzNxIiwicHJvZHVjdElkIjoicHJvZC0xNzk2MzEyMjUwMzY2LTBwb20wIiwic2VyaWFsTnVtYmVyIjoiWUhGR0dGLTEyNS0wMDAzIiwiYmF0Y2hJZCI6IjEyNSIsImNyZWF0ZWRBdCI6IjIwMjYtMTItMDNUMTU6Mzc6MzAuMzc2WiJ9.2b3df0357520820196016338f84f6133b03b0a6e8ab70710a363a7a093547bdc",
+    "scannedAt": "2026-12-03T15:42:14.482Z",
+    "role": "customer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1796312589705-507d4",
+    "unitId": "unit-1796312250470-2-main",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTYzMTIyNTA0NzAtMi1tYWluIiwicHJvZHVjdElkIjoicHJvZC0xNzk2MzEyMjUwMzY2LTBwb20wIiwic2VyaWFsTnVtYmVyIjoiWUhGR0dGLTEyNS0wMDAyIiwiYmF0Y2hJZCI6IjEyNSIsImNyZWF0ZWRBdCI6IjIwMjYtMTItMDNUMTU6Mzc6MzAuMzc2WiJ9.c8fd35909458b2e57d16f3d88681ba17f0023f64ec10f7a601de50394b9fde2e",
+    "scannedAt": "2026-12-03T15:43:09.705Z",
+    "role": "customer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1796312613746-6ouk1",
+    "unitId": "unit-1796312250470-2-main",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTYzMTIyNTA0NzAtMi1tYWluIiwicHJvZHVjdElkIjoicHJvZC0xNzk2MzEyMjUwMzY2LTBwb20wIiwic2VyaWFsTnVtYmVyIjoiWUhGR0dGLTEyNS0wMDAyIiwiYmF0Y2hJZCI6IjEyNSIsImNyZWF0ZWRBdCI6IjIwMjYtMTItMDNUMTU6Mzc6MzAuMzc2WiJ9.c8fd35909458b2e57d16f3d88681ba17f0023f64ec10f7a601de50394b9fde2e",
+    "scannedAt": "2026-12-03T15:43:33.746Z",
+    "role": "customer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1796312645422-szg54",
+    "unitId": "unit-1796312250507-3-to3q",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTYzMTIyNTA1MDctMy10bzNxIiwicHJvZHVjdElkIjoicHJvZC0xNzk2MzEyMjUwMzY2LTBwb20wIiwic2VyaWFsTnVtYmVyIjoiWUhGR0dGLTEyNS0wMDAzIiwiYmF0Y2hJZCI6IjEyNSIsImNyZWF0ZWRBdCI6IjIwMjYtMTItMDNUMTU6Mzc6MzAuMzc2WiJ9.2b3df0357520820196016338f84f6133b03b0a6e8ab70710a363a7a093547bdc",
+    "scannedAt": "2026-12-03T15:44:05.422Z",
+    "role": "public",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1796314362608-sgmz4",
+    "unitId": "unit-1796314295793-2-57vu",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTYzMTQyOTU3OTMtMi01N3Z1IiwicHJvZHVjdElkIjoicHJvZC0xNzk2MzE0Mjk1NjEyLXdyNW9oIiwic2VyaWFsTnVtYmVyIjoiREhGSC1IVEdGQi0wMDAyIiwiYmF0Y2hJZCI6IkhUR0ZCIiwiY3JlYXRlZEF0IjoiMjAyNi0xMi0wM1QxNjoxMTozNS42MzVaIn0.d435461d866d947c769c8db4098b5b2ab8935b754ae50d05df0cfa8c3b4cf610",
+    "scannedAt": "2026-12-03T16:12:42.608Z",
+    "role": "retailer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1796314467273-h2cyb",
+    "unitId": "unit-1796314295793-2-57vu",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTYzMTQyOTU3OTMtMi01N3Z1IiwicHJvZHVjdElkIjoicHJvZC0xNzk2MzE0Mjk1NjEyLXdyNW9oIiwic2VyaWFsTnVtYmVyIjoiREhGSC1IVEdGQi0wMDAyIiwiYmF0Y2hJZCI6IkhUR0ZCIiwiY3JlYXRlZEF0IjoiMjAyNi0xMi0wM1QxNjoxMTozNS42MzVaIn0.d435461d866d947c769c8db4098b5b2ab8935b754ae50d05df0cfa8c3b4cf610",
+    "scannedAt": "2026-12-03T16:14:27.273Z",
+    "role": "customer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1796648878642-k1hqu",
+    "unitId": "unit-1796314295793-2-57vu",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTYzMTQyOTU3OTMtMi01N3Z1IiwicHJvZHVjdElkIjoicHJvZC0xNzk2MzE0Mjk1NjEyLXdyNW9oIiwic2VyaWFsTnVtYmVyIjoiREhGSC1IVEdGQi0wMDAyIiwiYmF0Y2hJZCI6IkhUR0ZCIiwiY3JlYXRlZEF0IjoiMjAyNi0xMi0wM1QxNjoxMTozNS42MzVaIn0.d435461d866d947c769c8db4098b5b2ab8935b754ae50d05df0cfa8c3b4cf610",
+    "scannedAt": "2026-12-07T13:07:58.642Z",
+    "role": "customer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.7977.167 Safari/537.36 Antigravity/2.38.0",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1796649256914-0d107",
+    "unitId": "unit-1796314295635-1-4pqz",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTYzMTQyOTU2MzUtMS00cHF6IiwicHJvZHVjdElkIjoicHJvZC0xNzk2MzE0Mjk1NjEyLXdyNW9oIiwic2VyaWFsTnVtYmVyIjoiREhGSC1IVEdGQi0wMDAxIiwiYmF0Y2hJZCI6IkhUR0ZCIiwiY3JlYXRlZEF0IjoiMjAyNi0xMi0wM1QxNjoxMTozNS42MzVaIn0.16fc62d668642795d3b815546c34af9a186dea4b2afcab7a372f77c52dd97de5",
+    "scannedAt": "2026-12-07T13:14:16.914Z",
+    "role": "retailer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.7977.167 Safari/537.36 Antigravity/2.38.0",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1796709408313-c2h5u",
+    "unitId": "unit-1796314295793-2-57vu",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTYzMTQyOTU3OTMtMi01N3Z1IiwicHJvZHVjdElkIjoicHJvZC0xNzk2MzE0Mjk1NjEyLXdyNW9oIiwic2VyaWFsTnVtYmVyIjoiREhGSC1IVEdGQi0wMDAyIiwiYmF0Y2hJZCI6IkhUR0ZCIiwiY3JlYXRlZEF0IjoiMjAyNi0xMi0wM1QxNjoxMTozNS42MzVaIn0.d435461d866d947c769c8db4098b5b2ab8935b754ae50d05df0cfa8c3b4cf610",
+    "scannedAt": "2026-12-08T05:56:48.313Z",
+    "role": "retailer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.7977.167 Safari/537.36 Antigravity/2.38.0",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1796709561045-15vth",
+    "unitId": "unit-1796312250470-2-main",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTYzMTIyNTA0NzAtMi1tYWluIiwicHJvZHVjdElkIjoicHJvZC0xNzk2MzEyMjUwMzY2LTBwb20wIiwic2VyaWFsTnVtYmVyIjoiWUhGR0dGLTEyNS0wMDAyIiwiYmF0Y2hJZCI6IjEyNSIsImNyZWF0ZWRBdCI6IjIwMjYtMTItMDNUMTU6Mzc6MzAuMzc2WiJ9.c8fd35909458b2e57d16f3d88681ba17f0023f64ec10f7a601de50394b9fde2e",
+    "scannedAt": "2026-12-08T05:59:21.045Z",
+    "role": "customer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.7977.167 Safari/537.36 Antigravity/2.38.0",
+    "isSuspicious": false
+  },
+  {
+    "id": "scan-1796709562360-6ciof",
+    "unitId": "unit-1796312250470-2-main",
+    "token": "eyJ1bml0SWQiOiJ1bml0LTE3OTYzMTIyNTA0NzAtMi1tYWluIiwicHJvZHVjdElkIjoicHJvZC0xNzk2MzEyMjUwMzY2LTBwb20wIiwic2VyaWFsTnVtYmVyIjoiWUhGR0dGLTEyNS0wMDAyIiwiYmF0Y2hJZCI6IjEyNSIsImNyZWF0ZWRBdCI6IjIwMjYtMTItMDNUMTU6Mzc6MzAuMzc2WiJ9.c8fd35909458b2e57d16f3d88681ba17f0023f64ec10f7a601de50394b9fde2e",
+    "scannedAt": "2026-12-08T05:59:22.360Z",
+    "role": "customer",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.7977.167 Safari/537.36 Antigravity/2.38.0",
+    "isSuspicious": false
+  }
+]

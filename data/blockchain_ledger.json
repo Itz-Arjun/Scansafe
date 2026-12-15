@@ -1,0 +1,1167 @@
+[
+  {
+    "id": "blk-1794925097122-ytwj4f",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1794925096994-7b9zl",
+    "dataHash": "05f10fef832994bf5cf857266b1fef74b5bda3ce5832aa4aef7e52de60467be6",
+    "previousHash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "blockNumber": 1,
+    "timestamp": "2026-11-17T14:18:17.121Z",
+    "simulated": true,
+    "details": {
+      "manufacturerId": "usr-1794925095837-eomu3",
+      "manufacturerName": "Global Audio Dynamics Ltd",
+      "productName": "ScanSafe Studio Monitor One",
+      "sku": "SS-MONO-01",
+      "batchId": "BATCH-SINGLE",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "blk-1794925097134-y207zz",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1794925096994-7b9zl",
+    "dataHash": "c172cda988843936ed9adc87c4a903185058450b309139a4e9ed8f1795a5cd4d",
+    "previousHash": "05f10fef832994bf5cf857266b1fef74b5bda3ce5832aa4aef7e52de60467be6",
+    "blockNumber": 2,
+    "timestamp": "2026-11-17T14:18:17.134Z",
+    "simulated": true,
+    "details": {
+      "totalUnits": 1,
+      "batchId": "BATCH-SINGLE",
+      "firstSerial": "SS-MONO-01-BATCH-SINGLE-0001",
+      "lastSerial": "SS-MONO-01-BATCH-SINGLE-0001"
+    }
+  },
+  {
+    "id": "blk-1794925097327-rgjt5j",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1794925097145-rhu6f",
+    "dataHash": "6999e060619c088838bdee6eea67b596ca8275f6c08212bba90fea6e2c8664e1",
+    "previousHash": "c172cda988843936ed9adc87c4a903185058450b309139a4e9ed8f1795a5cd4d",
+    "blockNumber": 3,
+    "timestamp": "2026-11-17T14:18:17.327Z",
+    "simulated": true,
+    "details": {
+      "manufacturerId": "usr-1794925095837-eomu3",
+      "manufacturerName": "Global Audio Dynamics Ltd",
+      "productName": "Apex Pro ANC Headset ⚡ \"Limited Edition\" & Hi-Res <Studio Edition>",
+      "sku": "APX-ANC900",
+      "batchId": "B2026-ALPHA",
+      "quantity": 5
+    }
+  },
+  {
+    "id": "blk-1794925097336-h5oyuw",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1794925097145-rhu6f",
+    "dataHash": "6bced6e87606a31bdf8038ebce25a462827a1a7e78a9bcf639ebb58602eff1ea",
+    "previousHash": "6999e060619c088838bdee6eea67b596ca8275f6c08212bba90fea6e2c8664e1",
+    "blockNumber": 4,
+    "timestamp": "2026-11-17T14:18:17.336Z",
+    "simulated": true,
+    "details": {
+      "totalUnits": 5,
+      "batchId": "B2026-ALPHA",
+      "firstSerial": "APX-ANC900-B2026-ALPHA-0001",
+      "lastSerial": "APX-ANC900-B2026-ALPHA-0005"
+    }
+  },
+  {
+    "id": "blk-1794925099050-kab3mn",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1794925097352-si7mx",
+    "dataHash": "f05bff282d0b6e0f07cacac950d646b17e82b6a120faab31f71a445089e1a381",
+    "previousHash": "6bced6e87606a31bdf8038ebce25a462827a1a7e78a9bcf639ebb58602eff1ea",
+    "blockNumber": 5,
+    "timestamp": "2026-11-17T14:18:19.050Z",
+    "simulated": true,
+    "details": {
+      "manufacturerId": "usr-1794925095837-eomu3",
+      "manufacturerName": "Global Audio Dynamics Ltd",
+      "productName": "Industrial Smart Tracker Beacon",
+      "sku": "TRK-IND-100",
+      "batchId": "BATCH-CENTURY",
+      "quantity": 100
+    }
+  },
+  {
+    "id": "blk-1794925099055-dqn3d6",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1794925097352-si7mx",
+    "dataHash": "9c9ef09219f3d837ed91ba9ff26893de4f22005596f9c3f3c98461775c338622",
+    "previousHash": "f05bff282d0b6e0f07cacac950d646b17e82b6a120faab31f71a445089e1a381",
+    "blockNumber": 6,
+    "timestamp": "2026-11-17T14:18:19.055Z",
+    "simulated": true,
+    "details": {
+      "totalUnits": 100,
+      "batchId": "BATCH-CENTURY",
+      "firstSerial": "TRK-IND-100-BATCH-CENTURY-0001",
+      "lastSerial": "TRK-IND-100-BATCH-CENTURY-0100"
+    }
+  },
+  {
+    "id": "blk-1794925099132-k5y01l",
+    "eventType": "RETAIL_UPDATE",
+    "unitId": "unit-1794925097154-1-oda6",
+    "productId": "prod-1794925097145-rhu6f",
+    "dataHash": "0394553a24b00dbbf64f93c786aea21a1980d154e1c3031cf85938845639bbe2",
+    "previousHash": "9c9ef09219f3d837ed91ba9ff26893de4f22005596f9c3f3c98461775c338622",
+    "blockNumber": 7,
+    "timestamp": "2026-11-17T14:18:19.132Z",
+    "simulated": true,
+    "details": {
+      "retailerId": "usr-1794925096161-8f02n",
+      "retailerName": "Central Electronics Hub",
+      "shopName": "Central Electronics Retail Emporium",
+      "shopAddress": "Unit 44, Tech Commercial Center, Metro City",
+      "purchaseDate": "2026-11-17",
+      "sellingPrice": 5999
+    }
+  },
+  {
+    "id": "blk-1794925099192-2aczlj",
+    "eventType": "OWNERSHIP_CLAIMED",
+    "unitId": "unit-1794925097154-1-oda6",
+    "productId": "prod-1794925097145-rhu6f",
+    "dataHash": "32d8d9f941a7bf502d151a966d004e0881aec67dd38cb84e8755e8fc320e32b6",
+    "previousHash": "0394553a24b00dbbf64f93c786aea21a1980d154e1c3031cf85938845639bbe2",
+    "blockNumber": 8,
+    "timestamp": "2026-11-17T14:18:19.192Z",
+    "simulated": true,
+    "details": {
+      "ownerId": "usr-1794925096336-35enm",
+      "ownerName": "Alice Walker",
+      "serialNumber": "APX-ANC900-B2026-ALPHA-0001",
+      "timestamp": "2026-11-17T14:18:19.178Z"
+    }
+  },
+  {
+    "id": "blk-1794925099247-tspc70",
+    "eventType": "OWNERSHIP_TRANSFERRED",
+    "unitId": "unit-1794925097154-1-oda6",
+    "productId": "prod-1794925097145-rhu6f",
+    "dataHash": "508386a00b7062d3c224c3e5da56f2f2a7aecf5a98734218f180e033772d8006",
+    "previousHash": "32d8d9f941a7bf502d151a966d004e0881aec67dd38cb84e8755e8fc320e32b6",
+    "blockNumber": 9,
+    "timestamp": "2026-11-17T14:18:19.247Z",
+    "simulated": true,
+    "details": {
+      "fromOwnerId": "usr-1794925096336-35enm",
+      "fromOwnerName": "Alice Walker",
+      "toOwnerId": "usr-1794925096475-b8ys8",
+      "toOwnerName": "Bob Martinez",
+      "serialNumber": "APX-ANC900-B2026-ALPHA-0001",
+      "timestamp": "2026-11-17T14:18:19.232Z"
+    }
+  },
+  {
+    "id": "blk-1794925099271-alckhj",
+    "eventType": "OWNERSHIP_TRANSFERRED",
+    "unitId": "unit-1794925097154-1-oda6",
+    "productId": "prod-1794925097145-rhu6f",
+    "dataHash": "5b843ded46958098d183ea959a2723ea0f428212fd716da5689702b3c5b490ec",
+    "previousHash": "508386a00b7062d3c224c3e5da56f2f2a7aecf5a98734218f180e033772d8006",
+    "blockNumber": 10,
+    "timestamp": "2026-11-17T14:18:19.271Z",
+    "simulated": true,
+    "details": {
+      "fromOwnerId": "usr-1794925096475-b8ys8",
+      "fromOwnerName": "Bob Martinez",
+      "toOwnerId": "usr-1794925096625-pyep8",
+      "toOwnerName": "Carol Danvers",
+      "serialNumber": "APX-ANC900-B2026-ALPHA-0001",
+      "timestamp": "2026-11-17T14:18:19.259Z"
+    }
+  },
+  {
+    "id": "blk-1794925099491-akup4e",
+    "eventType": "PRODUCT_REGISTERED",
+    "dataHash": "82913d7a7ab57af2933c67ea8ca1d447ca9c86ecf4753f74d1ed87a4a0c7ed87",
+    "previousHash": "5b843ded46958098d183ea959a2723ea0f428212fd716da5689702b3c5b490ec",
+    "blockNumber": 11,
+    "timestamp": "2026-11-17T14:18:19.491Z",
+    "simulated": true,
+    "details": {
+      "item": "Block Link Test 1"
+    }
+  },
+  {
+    "id": "blk-1794925099498-lyxy8z",
+    "eventType": "RETAIL_UPDATE",
+    "dataHash": "5bb34d054455577fb5386636b1ded8af7d30ca5c5e68cd7da2f76b3025985125",
+    "previousHash": "82913d7a7ab57af2933c67ea8ca1d447ca9c86ecf4753f74d1ed87a4a0c7ed87",
+    "blockNumber": 12,
+    "timestamp": "2026-11-17T14:18:19.497Z",
+    "simulated": true,
+    "details": {
+      "item": "Block Link Test 2"
+    }
+  },
+  {
+    "id": "blk-1794925099534-mufvog",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1794925099506-zn5b1",
+    "dataHash": "108c46eca10e32c9521ff3128e4652f8c7da8c55ca2b7625871f2c337aefdead",
+    "previousHash": "5bb34d054455577fb5386636b1ded8af7d30ca5c5e68cd7da2f76b3025985125",
+    "blockNumber": 13,
+    "timestamp": "2026-11-17T14:18:19.534Z",
+    "simulated": true,
+    "details": {
+      "manufacturerId": "usr-1794925095837-eomu3",
+      "manufacturerName": "Global Audio Dynamics Ltd",
+      "productName": "XSS Test Product <script>alert(\"XSS\")</script><img src=x onerror=alert(1)>",
+      "sku": "XSS-TEST-99",
+      "batchId": "BATCH-XSS",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "blk-1794925099539-ymbk2m",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1794925099506-zn5b1",
+    "dataHash": "6e36eb476256db16bd1150d97ad25b553199960791dac1de920062c39bfeeebc",
+    "previousHash": "108c46eca10e32c9521ff3128e4652f8c7da8c55ca2b7625871f2c337aefdead",
+    "blockNumber": 14,
+    "timestamp": "2026-11-17T14:18:19.539Z",
+    "simulated": true,
+    "details": {
+      "totalUnits": 1,
+      "batchId": "BATCH-XSS",
+      "firstSerial": "XSS-TEST-99-BATCH-XSS-0001",
+      "lastSerial": "XSS-TEST-99-BATCH-XSS-0001"
+    }
+  },
+  {
+    "id": "blk-1795615415839-a1bq",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1795615415830-qub2",
+    "dataHash": "5c7ff89dde86fc3d3728e6d63d24f01914d3ff2d98cd579546796b30d7db9b42",
+    "previousHash": "6e36eb476256db16bd1150d97ad25b553199960791dac1de920062c39bfeeebc",
+    "blockNumber": 15,
+    "timestamp": "2026-11-25T14:03:35.941Z",
+    "simulated": true,
+    "details": {
+      "productId": "prod-1795615415830-qub2",
+      "manufacturerId": "usr-1795615415822-twvd",
+      "manufacturerName": "TechVault Electronics",
+      "productName": "TechVault ProBud X1 Earbuds",
+      "sku": "TV-PROBUD-X1",
+      "batchId": "BATCH-TV-2026-A",
+      "quantity": 5
+    }
+  },
+  {
+    "id": "blk-1795615415840-9nc6",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1795615415830-qub2",
+    "dataHash": "8e8b4f2c8e0d92e3178571a29e6b26fc0ac2dd7bad404e672fff85161cc81dbf",
+    "previousHash": "5c7ff89dde86fc3d3728e6d63d24f01914d3ff2d98cd579546796b30d7db9b42",
+    "blockNumber": 16,
+    "timestamp": "2026-11-25T14:03:35.941Z",
+    "simulated": true,
+    "details": {
+      "productId": "prod-1795615415830-qub2",
+      "totalUnits": 5,
+      "batchId": "BATCH-TV-2026-A",
+      "firstSerial": "TV-PROBUD-X1-BATCH-TV-2026-A-0001",
+      "lastSerial": "TV-PROBUD-X1-BATCH-TV-2026-A-0005"
+    }
+  },
+  {
+    "id": "blk-1795615415844-xtjz",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1795615415831-zzu1",
+    "dataHash": "f63ec59416451238ef4005cef3302efc8193ca69eb19a3ca9b2e10378b379d12",
+    "previousHash": "8e8b4f2c8e0d92e3178571a29e6b26fc0ac2dd7bad404e672fff85161cc81dbf",
+    "blockNumber": 17,
+    "timestamp": "2026-11-25T14:03:35.941Z",
+    "simulated": true,
+    "details": {
+      "productId": "prod-1795615415831-zzu1",
+      "manufacturerId": "usr-1795615415822-twvd",
+      "manufacturerName": "TechVault Electronics",
+      "productName": "TechVault SmartWatch S3",
+      "sku": "TV-WATCH-S3",
+      "batchId": "BATCH-TV-2026-B",
+      "quantity": 3
+    }
+  },
+  {
+    "id": "blk-1795615415845-qhzq",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1795615415831-zzu1",
+    "dataHash": "bb95c2d1519524c3fcfc88cb3d7c2c0fe00614552efdbcb1719a513e301ccb84",
+    "previousHash": "f63ec59416451238ef4005cef3302efc8193ca69eb19a3ca9b2e10378b379d12",
+    "blockNumber": 18,
+    "timestamp": "2026-11-25T14:03:35.941Z",
+    "simulated": true,
+    "details": {
+      "productId": "prod-1795615415831-zzu1",
+      "totalUnits": 3,
+      "batchId": "BATCH-TV-2026-B",
+      "firstSerial": "TV-WATCH-S3-BATCH-TV-2026-B-0001",
+      "lastSerial": "TV-WATCH-S3-BATCH-TV-2026-B-0003"
+    }
+  },
+  {
+    "id": "blk-1795615415850-92sw",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1795615415832-n9ep",
+    "dataHash": "dc3a7e15e0fae2247e17ae621c32abda73cca2d0cc9928a976a5a040d8858184",
+    "previousHash": "bb95c2d1519524c3fcfc88cb3d7c2c0fe00614552efdbcb1719a513e301ccb84",
+    "blockNumber": 19,
+    "timestamp": "2026-11-25T14:03:35.941Z",
+    "simulated": true,
+    "details": {
+      "productId": "prod-1795615415832-n9ep",
+      "manufacturerId": "usr-1795615415826-g3zu",
+      "manufacturerName": "NovaBrand Industries",
+      "productName": "NovaBrand AirPure 500 Purifier",
+      "sku": "NB-AIRPURE-500",
+      "batchId": "BATCH-NB-2026-A",
+      "quantity": 4
+    }
+  },
+  {
+    "id": "blk-1795615415851-geow",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1795615415832-n9ep",
+    "dataHash": "7f0fbc37d481f2a90c4dcc08ace3bf94f8c3cc6cb64c4a482dfcb246e9b29db0",
+    "previousHash": "dc3a7e15e0fae2247e17ae621c32abda73cca2d0cc9928a976a5a040d8858184",
+    "blockNumber": 20,
+    "timestamp": "2026-11-25T14:03:35.941Z",
+    "simulated": true,
+    "details": {
+      "productId": "prod-1795615415832-n9ep",
+      "totalUnits": 4,
+      "batchId": "BATCH-NB-2026-A",
+      "firstSerial": "NB-AIRPURE-500-BATCH-NB-2026-A-0001",
+      "lastSerial": "NB-AIRPURE-500-BATCH-NB-2026-A-0004"
+    }
+  },
+  {
+    "id": "blk-1795615415858-hppk",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1795615415833-9njg",
+    "dataHash": "a937c6143528a2a94b4d0bbb217f32126976cb7baec3e4e5a5ff408fc29a64b3",
+    "previousHash": "7f0fbc37d481f2a90c4dcc08ace3bf94f8c3cc6cb64c4a482dfcb246e9b29db0",
+    "blockNumber": 21,
+    "timestamp": "2026-11-25T14:03:35.942Z",
+    "simulated": true,
+    "details": {
+      "productId": "prod-1795615415833-9njg",
+      "manufacturerId": "usr-1795615415826-g3zu",
+      "manufacturerName": "NovaBrand Industries",
+      "productName": "NovaBrand PowerDesk 65W Charger",
+      "sku": "NB-PWRDESK-65",
+      "batchId": "BATCH-NB-2026-B",
+      "quantity": 6
+    }
+  },
+  {
+    "id": "blk-1795615415859-hlj7",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1795615415833-9njg",
+    "dataHash": "86a82bf69dca397a9188ee552cff08709e40b43b6d5198bcd6340084fb7b835d",
+    "previousHash": "a937c6143528a2a94b4d0bbb217f32126976cb7baec3e4e5a5ff408fc29a64b3",
+    "blockNumber": 22,
+    "timestamp": "2026-11-25T14:03:35.942Z",
+    "simulated": true,
+    "details": {
+      "productId": "prod-1795615415833-9njg",
+      "totalUnits": 6,
+      "batchId": "BATCH-NB-2026-B",
+      "firstSerial": "NB-PWRDESK-65-BATCH-NB-2026-B-0001",
+      "lastSerial": "NB-PWRDESK-65-BATCH-NB-2026-B-0006"
+    }
+  },
+  {
+    "id": "blk-1795615415861-lsm3",
+    "eventType": "RETAIL_UPDATE",
+    "productId": "prod-1795615415830-qub2",
+    "dataHash": "1dc0984e7bd775d004f5d59e79bf4bf1bc9cfc78b0f7e8097884923d2792cd21",
+    "previousHash": "86a82bf69dca397a9188ee552cff08709e40b43b6d5198bcd6340084fb7b835d",
+    "blockNumber": 23,
+    "timestamp": "2026-11-25T14:03:35.942Z",
+    "simulated": true,
+    "details": {
+      "unitId": "unit-1795615415834-8s36",
+      "productId": "prod-1795615415830-qub2",
+      "retailerId": "usr-1795615415823-z8kn",
+      "retailerName": "QuickMart Electronics",
+      "shopName": "QuickMart Electronics",
+      "purchaseDate": "2026-11-01",
+      "sellingPrice": 3499
+    }
+  },
+  {
+    "id": "blk-1795615415863-rcvf",
+    "eventType": "RETAIL_UPDATE",
+    "productId": "prod-1795615415830-qub2",
+    "dataHash": "ce51df5e58a32e64ce4f673b3da55d02b41ce236e5b6e7ed6687083432352c50",
+    "previousHash": "1dc0984e7bd775d004f5d59e79bf4bf1bc9cfc78b0f7e8097884923d2792cd21",
+    "blockNumber": 24,
+    "timestamp": "2026-11-25T14:03:35.942Z",
+    "simulated": true,
+    "details": {
+      "unitId": "unit-1795615415835-gju1",
+      "productId": "prod-1795615415830-qub2",
+      "retailerId": "usr-1795615415823-z8kn",
+      "retailerName": "QuickMart Electronics",
+      "shopName": "QuickMart Electronics",
+      "purchaseDate": "2026-11-01",
+      "sellingPrice": 3499
+    }
+  },
+  {
+    "id": "blk-1795615415865-9ixy",
+    "eventType": "RETAIL_UPDATE",
+    "productId": "prod-1795615415831-zzu1",
+    "dataHash": "226c1bdec61c93fcb88bbed4d03225edd86264f9b40746ca84766a60776c3065",
+    "previousHash": "ce51df5e58a32e64ce4f673b3da55d02b41ce236e5b6e7ed6687083432352c50",
+    "blockNumber": 25,
+    "timestamp": "2026-11-25T14:03:35.942Z",
+    "simulated": true,
+    "details": {
+      "unitId": "unit-1795615415841-6003",
+      "productId": "prod-1795615415831-zzu1",
+      "retailerId": "usr-1795615415823-z8kn",
+      "retailerName": "QuickMart Electronics",
+      "shopName": "QuickMart Electronics",
+      "purchaseDate": "2026-11-01",
+      "sellingPrice": 9499
+    }
+  },
+  {
+    "id": "blk-1795615415867-na4l",
+    "eventType": "RETAIL_UPDATE",
+    "productId": "prod-1795615415832-n9ep",
+    "dataHash": "14dc95835dd50c7b7cc241d5d92cd5274292222c7520b7cbb3682d3b2fd172a7",
+    "previousHash": "226c1bdec61c93fcb88bbed4d03225edd86264f9b40746ca84766a60776c3065",
+    "blockNumber": 26,
+    "timestamp": "2026-11-25T14:03:35.942Z",
+    "simulated": true,
+    "details": {
+      "unitId": "unit-1795615415846-s09p",
+      "productId": "prod-1795615415832-n9ep",
+      "retailerId": "usr-1795615415827-ymcg",
+      "retailerName": "TechZone Retail",
+      "shopName": "TechZone Retail Hub",
+      "purchaseDate": "2026-11-01",
+      "sellingPrice": 6999
+    }
+  },
+  {
+    "id": "blk-1795615415869-uqjy",
+    "eventType": "RETAIL_UPDATE",
+    "productId": "prod-1795615415832-n9ep",
+    "dataHash": "1a19994557247b18d184586cc6044a6b8b764b82ad08709537df9bc0f4ec8a86",
+    "previousHash": "14dc95835dd50c7b7cc241d5d92cd5274292222c7520b7cbb3682d3b2fd172a7",
+    "blockNumber": 27,
+    "timestamp": "2026-11-25T14:03:35.942Z",
+    "simulated": true,
+    "details": {
+      "unitId": "unit-1795615415847-bkop",
+      "productId": "prod-1795615415832-n9ep",
+      "retailerId": "usr-1795615415827-ymcg",
+      "retailerName": "TechZone Retail",
+      "shopName": "TechZone Retail Hub",
+      "purchaseDate": "2026-11-01",
+      "sellingPrice": 6999
+    }
+  },
+  {
+    "id": "blk-1795615415871-naz4",
+    "eventType": "RETAIL_UPDATE",
+    "productId": "prod-1795615415833-9njg",
+    "dataHash": "4b48207fe76debdc971a0c073af25e28790f1fd0dd2e43aa8bf81f415e2f5ac7",
+    "previousHash": "1a19994557247b18d184586cc6044a6b8b764b82ad08709537df9bc0f4ec8a86",
+    "blockNumber": 28,
+    "timestamp": "2026-11-25T14:03:35.942Z",
+    "simulated": true,
+    "details": {
+      "unitId": "unit-1795615415852-3b32",
+      "productId": "prod-1795615415833-9njg",
+      "retailerId": "usr-1795615415827-ymcg",
+      "retailerName": "TechZone Retail",
+      "shopName": "TechZone Retail Hub",
+      "purchaseDate": "2026-11-01",
+      "sellingPrice": 2299
+    }
+  },
+  {
+    "id": "blk-1795615415873-roz8",
+    "eventType": "RETAIL_UPDATE",
+    "productId": "prod-1795615415833-9njg",
+    "dataHash": "b3bdf5abb139cd20cfc2b427b19bc55264311416edd42b376db3c6ff75cda0f6",
+    "previousHash": "4b48207fe76debdc971a0c073af25e28790f1fd0dd2e43aa8bf81f415e2f5ac7",
+    "blockNumber": 29,
+    "timestamp": "2026-11-25T14:03:35.942Z",
+    "simulated": true,
+    "details": {
+      "unitId": "unit-1795615415853-dpsa",
+      "productId": "prod-1795615415833-9njg",
+      "retailerId": "usr-1795615415827-ymcg",
+      "retailerName": "TechZone Retail",
+      "shopName": "TechZone Retail Hub",
+      "purchaseDate": "2026-11-01",
+      "sellingPrice": 2299
+    }
+  },
+  {
+    "id": "blk-1795615415875-1p1n",
+    "eventType": "OWNERSHIP_REGISTERED",
+    "productId": "prod-1795615415830-qub2",
+    "dataHash": "fbaadbe4bff7ba3a80b1eaa24852c1fc449df3a5d9669f64c66a1006ed5f424b",
+    "previousHash": "b3bdf5abb139cd20cfc2b427b19bc55264311416edd42b376db3c6ff75cda0f6",
+    "blockNumber": 30,
+    "timestamp": "2026-11-25T14:03:35.942Z",
+    "simulated": true,
+    "details": {
+      "unitId": "unit-1795615415834-8s36",
+      "productId": "prod-1795615415830-qub2",
+      "customerId": "usr-1795615415824-fdjr",
+      "customerName": "Riya Sharma",
+      "serialNumber": "TV-PROBUD-X1-BATCH-TV-2026-A-0001"
+    }
+  },
+  {
+    "id": "blk-1795615415877-ru29",
+    "eventType": "OWNERSHIP_REGISTERED",
+    "productId": "prod-1795615415831-zzu1",
+    "dataHash": "3f065a17168a93f865c99b2dd8486507cebf3fe3f5ef77e4f2105af44dc6e9b6",
+    "previousHash": "fbaadbe4bff7ba3a80b1eaa24852c1fc449df3a5d9669f64c66a1006ed5f424b",
+    "blockNumber": 31,
+    "timestamp": "2026-11-25T14:03:35.942Z",
+    "simulated": true,
+    "details": {
+      "unitId": "unit-1795615415841-6003",
+      "productId": "prod-1795615415831-zzu1",
+      "customerId": "usr-1795615415825-npgd",
+      "customerName": "Arjun Mehta",
+      "serialNumber": "TV-WATCH-S3-BATCH-TV-2026-B-0001"
+    }
+  },
+  {
+    "id": "blk-1795615415879-s4vv",
+    "eventType": "OWNERSHIP_TRANSFERRED",
+    "productId": "prod-1795615415830-qub2",
+    "dataHash": "6ff8f27289e528106dd53db4e1225cd6a5fdab94bba7b468969e0db1bfbbd1e4",
+    "previousHash": "3f065a17168a93f865c99b2dd8486507cebf3fe3f5ef77e4f2105af44dc6e9b6",
+    "blockNumber": 32,
+    "timestamp": "2026-11-25T14:03:35.942Z",
+    "simulated": true,
+    "details": {
+      "unitId": "unit-1795615415834-8s36",
+      "productId": "prod-1795615415830-qub2",
+      "fromOwnerId": "usr-1795615415824-fdjr",
+      "fromOwnerName": "Riya Sharma",
+      "toOwnerId": "usr-1795615415825-npgd",
+      "toOwnerName": "Arjun Mehta",
+      "serialNumber": "TV-PROBUD-X1-BATCH-TV-2026-A-0001"
+    }
+  },
+  {
+    "id": "blk-1795615415881-oby7",
+    "eventType": "OWNERSHIP_REGISTERED",
+    "productId": "prod-1795615415832-n9ep",
+    "dataHash": "d488562fbb5b54d2c39e96c2b9f8925a5a9211f832218d10e32176babd542f29",
+    "previousHash": "6ff8f27289e528106dd53db4e1225cd6a5fdab94bba7b468969e0db1bfbbd1e4",
+    "blockNumber": 33,
+    "timestamp": "2026-11-25T14:03:35.942Z",
+    "simulated": true,
+    "details": {
+      "unitId": "unit-1795615415846-s09p",
+      "productId": "prod-1795615415832-n9ep",
+      "customerId": "usr-1795615415828-nf50",
+      "customerName": "Sofia Reyes",
+      "serialNumber": "NB-AIRPURE-500-BATCH-NB-2026-A-0001"
+    }
+  },
+  {
+    "id": "blk-1795615415883-ngdy",
+    "eventType": "OWNERSHIP_REGISTERED",
+    "productId": "prod-1795615415833-9njg",
+    "dataHash": "1d4a4f09c0e4c837e2d71847cf2dd574561874952ffc7a980d90190f7e2c11ba",
+    "previousHash": "d488562fbb5b54d2c39e96c2b9f8925a5a9211f832218d10e32176babd542f29",
+    "blockNumber": 34,
+    "timestamp": "2026-11-25T14:03:35.942Z",
+    "simulated": true,
+    "details": {
+      "unitId": "unit-1795615415852-3b32",
+      "productId": "prod-1795615415833-9njg",
+      "customerId": "usr-1795615415829-lecc",
+      "customerName": "Marco Costa",
+      "serialNumber": "NB-PWRDESK-65-BATCH-NB-2026-B-0001"
+    }
+  },
+  {
+    "id": "blk-1795616051929-1rh8o4",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1795616051704-ubwe9",
+    "dataHash": "37b048d8942b4644d884961bae93c832c49a2466fb1455ec93529a035408b5f0",
+    "previousHash": "1d4a4f09c0e4c837e2d71847cf2dd574561874952ffc7a980d90190f7e2c11ba",
+    "blockNumber": 35,
+    "timestamp": "2026-11-25T14:14:11.928Z",
+    "simulated": true,
+    "details": {
+      "manufacturerId": "usr-1795615415826-g3zu",
+      "manufacturerName": "NovaBrand Industries",
+      "productName": "nike",
+      "sku": "EEL",
+      "batchId": "112233",
+      "quantity": 5
+    }
+  },
+  {
+    "id": "blk-1795616051937-e7co25",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1795616051704-ubwe9",
+    "dataHash": "8f82b7bc3f259456bcb8562370d9f068b81137e16062b35f3bdb379328a51ffe",
+    "previousHash": "37b048d8942b4644d884961bae93c832c49a2466fb1455ec93529a035408b5f0",
+    "blockNumber": 36,
+    "timestamp": "2026-11-25T14:14:11.937Z",
+    "simulated": true,
+    "details": {
+      "totalUnits": 5,
+      "batchId": "112233",
+      "firstSerial": "EEL-112233-0001",
+      "lastSerial": "EEL-112233-0005"
+    }
+  },
+  {
+    "id": "blk-1795616520009-ora7in",
+    "eventType": "OWNERSHIP_CLAIMED",
+    "unitId": "unit-1795616051710-1-6kvz",
+    "productId": "prod-1795616051704-ubwe9",
+    "dataHash": "ef60f28e2b6c8dcf40817ad1be983365eba8eeb8ae39deed0af02f088a556340",
+    "previousHash": "8f82b7bc3f259456bcb8562370d9f068b81137e16062b35f3bdb379328a51ffe",
+    "blockNumber": 37,
+    "timestamp": "2026-11-25T14:22:00.009Z",
+    "simulated": true,
+    "details": {
+      "ownerId": "usr-1795615415824-fdjr",
+      "ownerName": "Riya Sharma",
+      "serialNumber": "EEL-112233-0001",
+      "timestamp": "2026-11-25T14:21:59.983Z"
+    }
+  },
+  {
+    "id": "blk-1795616682567-s4mklv",
+    "eventType": "RETAIL_UPDATE",
+    "unitId": "unit-1795616051710-1-6kvz",
+    "productId": "prod-1795616051704-ubwe9",
+    "dataHash": "919c476dd7803aea559021a7917b4f65dc00e69601ab29c330962571ac9dedcb",
+    "previousHash": "ef60f28e2b6c8dcf40817ad1be983365eba8eeb8ae39deed0af02f088a556340",
+    "blockNumber": 38,
+    "timestamp": "2026-11-25T14:24:42.567Z",
+    "simulated": true,
+    "details": {
+      "retailerId": "usr-1795615415823-z8kn",
+      "retailerName": "QuickMart Electronics",
+      "shopName": "QuickMart Electronics",
+      "shopAddress": "Shop 7, Linking Road, Mumbai 400050",
+      "purchaseDate": "2026-11-04",
+      "sellingPrice": 110
+    }
+  },
+  {
+    "id": "blk-1795616977638-8cn6vc",
+    "eventType": "RETAIL_UPDATE",
+    "unitId": "unit-1795616051787-2-e6ny",
+    "productId": "prod-1795616051704-ubwe9",
+    "dataHash": "bd470fd3d5c09f3de9c2a8866e8dfb00072dbf7677ecfc065976dc4817b81c97",
+    "previousHash": "919c476dd7803aea559021a7917b4f65dc00e69601ab29c330962571ac9dedcb",
+    "blockNumber": 39,
+    "timestamp": "2026-11-25T14:29:37.638Z",
+    "simulated": true,
+    "details": {
+      "retailerId": "usr-1795615415823-z8kn",
+      "retailerName": "QuickMart Electronics",
+      "shopName": "QuickMart Electronics",
+      "shopAddress": "Shop 7, Linking Road, Mumbai 400050",
+      "purchaseDate": "2026-11-19",
+      "sellingPrice": 4590
+    }
+  },
+  {
+    "id": "blk-1795617036266-17bqee",
+    "eventType": "OWNERSHIP_CLAIMED",
+    "unitId": "unit-1795616051787-2-e6ny",
+    "productId": "prod-1795616051704-ubwe9",
+    "dataHash": "b94ff2f52717f094a8a07d1f5f26f5ca579db68f664152eadd97de4ed70c6bb2",
+    "previousHash": "bd470fd3d5c09f3de9c2a8866e8dfb00072dbf7677ecfc065976dc4817b81c97",
+    "blockNumber": 40,
+    "timestamp": "2026-11-25T14:30:36.265Z",
+    "simulated": true,
+    "details": {
+      "ownerId": "usr-1795615415825-npgd",
+      "ownerName": "Arjun Mehta",
+      "serialNumber": "EEL-112233-0002",
+      "timestamp": "2026-11-25T14:30:36.229Z"
+    }
+  },
+  {
+    "id": "blk-1795877358062-4g6rkz",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1795877357979-l7ltr",
+    "dataHash": "f2e4a0c31e41a7d9033d6add0f9e2f304b388d6b7c03a0ca76f5880694c9ce98",
+    "previousHash": "b94ff2f52717f094a8a07d1f5f26f5ca579db68f664152eadd97de4ed70c6bb2",
+    "blockNumber": 41,
+    "timestamp": "2026-11-28T14:49:18.062Z",
+    "simulated": true,
+    "details": {
+      "manufacturerId": "usr-1795877357293-k0lrv",
+      "manufacturerName": "Global Audio Dynamics Ltd",
+      "productName": "ScanSafe Studio Monitor One",
+      "sku": "SS-MONO-01",
+      "batchId": "BATCH-SINGLE",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "blk-1795877358070-2ffv5h",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1795877357979-l7ltr",
+    "dataHash": "ec5b9f984e21bf0efd8369aac193ea1d1a1c32ddbb816df57b26ad2cd0e81f85",
+    "previousHash": "f2e4a0c31e41a7d9033d6add0f9e2f304b388d6b7c03a0ca76f5880694c9ce98",
+    "blockNumber": 42,
+    "timestamp": "2026-11-28T14:49:18.070Z",
+    "simulated": true,
+    "details": {
+      "totalUnits": 1,
+      "batchId": "BATCH-SINGLE",
+      "firstSerial": "SS-MONO-01-BATCH-SINGLE-0001",
+      "lastSerial": "SS-MONO-01-BATCH-SINGLE-0001"
+    }
+  },
+  {
+    "id": "blk-1795877358204-b7ktgw",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1795877358080-bvelt",
+    "dataHash": "d1444c592be6ff05d3650aa26f052a060f5cc403c3d0052b9287d4c991b6ed19",
+    "previousHash": "ec5b9f984e21bf0efd8369aac193ea1d1a1c32ddbb816df57b26ad2cd0e81f85",
+    "blockNumber": 43,
+    "timestamp": "2026-11-28T14:49:18.204Z",
+    "simulated": true,
+    "details": {
+      "manufacturerId": "usr-1795877357293-k0lrv",
+      "manufacturerName": "Global Audio Dynamics Ltd",
+      "productName": "Apex Pro ANC Headset ⚡ \"Limited Edition\" & Hi-Res <Studio Edition>",
+      "sku": "APX-ANC900",
+      "batchId": "B2026-ALPHA",
+      "quantity": 5
+    }
+  },
+  {
+    "id": "blk-1795877358219-zsbccx",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1795877358080-bvelt",
+    "dataHash": "62446cd560d2e2be73f1668234a6ef0f05dbeff0aeab499ae93322c976c3b6b4",
+    "previousHash": "d1444c592be6ff05d3650aa26f052a060f5cc403c3d0052b9287d4c991b6ed19",
+    "blockNumber": 44,
+    "timestamp": "2026-11-28T14:49:18.219Z",
+    "simulated": true,
+    "details": {
+      "totalUnits": 5,
+      "batchId": "B2026-ALPHA",
+      "firstSerial": "APX-ANC900-B2026-ALPHA-0001",
+      "lastSerial": "APX-ANC900-B2026-ALPHA-0005"
+    }
+  },
+  {
+    "id": "blk-1795877360664-pmz38v",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1795877358230-xjrpp",
+    "dataHash": "7cdd51ac131b9a1b8274f70a19a0e1e62daa7cf824222d20a1ed41dca5c6ba97",
+    "previousHash": "62446cd560d2e2be73f1668234a6ef0f05dbeff0aeab499ae93322c976c3b6b4",
+    "blockNumber": 45,
+    "timestamp": "2026-11-28T14:49:20.663Z",
+    "simulated": true,
+    "details": {
+      "manufacturerId": "usr-1795877357293-k0lrv",
+      "manufacturerName": "Global Audio Dynamics Ltd",
+      "productName": "Industrial Smart Tracker Beacon",
+      "sku": "TRK-IND-100",
+      "batchId": "BATCH-CENTURY",
+      "quantity": 100
+    }
+  },
+  {
+    "id": "blk-1795877360685-zs5l77",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1795877358230-xjrpp",
+    "dataHash": "c58997023d6919414fd6665755d8b4c8d5b341305f2a998143408a87b274753e",
+    "previousHash": "7cdd51ac131b9a1b8274f70a19a0e1e62daa7cf824222d20a1ed41dca5c6ba97",
+    "blockNumber": 46,
+    "timestamp": "2026-11-28T14:49:20.684Z",
+    "simulated": true,
+    "details": {
+      "totalUnits": 100,
+      "batchId": "BATCH-CENTURY",
+      "firstSerial": "TRK-IND-100-BATCH-CENTURY-0001",
+      "lastSerial": "TRK-IND-100-BATCH-CENTURY-0100"
+    }
+  },
+  {
+    "id": "blk-1795877360976-96wdvu",
+    "eventType": "RETAIL_UPDATE",
+    "unitId": "unit-1795877358085-1-6obp",
+    "productId": "prod-1795877358080-bvelt",
+    "dataHash": "395f02ffc22881d52ac2a9aeb1623d4d5e2c07ae4bbe23aea2a59f33f8e58de0",
+    "previousHash": "c58997023d6919414fd6665755d8b4c8d5b341305f2a998143408a87b274753e",
+    "blockNumber": 47,
+    "timestamp": "2026-11-28T14:49:20.976Z",
+    "simulated": true,
+    "details": {
+      "retailerId": "usr-1795877357492-m5e4g",
+      "retailerName": "Central Electronics Hub",
+      "shopName": "Central Electronics Retail Emporium",
+      "shopAddress": "Unit 44, Tech Commercial Center, Metro City",
+      "purchaseDate": "2026-11-17",
+      "sellingPrice": 5999
+    }
+  },
+  {
+    "id": "blk-1795877361183-wlnom4",
+    "eventType": "OWNERSHIP_CLAIMED",
+    "unitId": "unit-1795877358085-1-6obp",
+    "productId": "prod-1795877358080-bvelt",
+    "dataHash": "cf45c3d89f53af22e90105a2efb6bfe87e7be10200c09a88bd2da0016099ab58",
+    "previousHash": "395f02ffc22881d52ac2a9aeb1623d4d5e2c07ae4bbe23aea2a59f33f8e58de0",
+    "blockNumber": 48,
+    "timestamp": "2026-11-28T14:49:21.183Z",
+    "simulated": true,
+    "details": {
+      "ownerId": "usr-1795877357602-ntaq2",
+      "ownerName": "Alice Walker",
+      "serialNumber": "APX-ANC900-B2026-ALPHA-0001",
+      "timestamp": "2026-11-28T14:49:21.129Z"
+    }
+  },
+  {
+    "id": "blk-1795877361359-kcmvzb",
+    "eventType": "OWNERSHIP_TRANSFERRED",
+    "unitId": "unit-1795877358085-1-6obp",
+    "productId": "prod-1795877358080-bvelt",
+    "dataHash": "c5006e6ab5e2964111d8702c60f314feb733a398f7fabe021d5b61b02a1d19d2",
+    "previousHash": "cf45c3d89f53af22e90105a2efb6bfe87e7be10200c09a88bd2da0016099ab58",
+    "blockNumber": 49,
+    "timestamp": "2026-11-28T14:49:21.359Z",
+    "simulated": true,
+    "details": {
+      "fromOwnerId": "usr-1795877357602-ntaq2",
+      "fromOwnerName": "Alice Walker",
+      "toOwnerId": "usr-1795877357695-j7nf5",
+      "toOwnerName": "Bob Martinez",
+      "serialNumber": "APX-ANC900-B2026-ALPHA-0001",
+      "timestamp": "2026-11-28T14:49:21.313Z"
+    }
+  },
+  {
+    "id": "blk-1795877361464-3zeu8u",
+    "eventType": "OWNERSHIP_TRANSFERRED",
+    "unitId": "unit-1795877358085-1-6obp",
+    "productId": "prod-1795877358080-bvelt",
+    "dataHash": "18585479048fe636fe62ffeac5377fd34f394b32a9aeec52ff8ed648274b1ec5",
+    "previousHash": "c5006e6ab5e2964111d8702c60f314feb733a398f7fabe021d5b61b02a1d19d2",
+    "blockNumber": 50,
+    "timestamp": "2026-11-28T14:49:21.464Z",
+    "simulated": true,
+    "details": {
+      "fromOwnerId": "usr-1795877357695-j7nf5",
+      "fromOwnerName": "Bob Martinez",
+      "toOwnerId": "usr-1795877357783-yvv3a",
+      "toOwnerName": "Carol Danvers",
+      "serialNumber": "APX-ANC900-B2026-ALPHA-0001",
+      "timestamp": "2026-11-28T14:49:21.404Z"
+    }
+  },
+  {
+    "id": "blk-1795877362193-6lcyz8",
+    "eventType": "PRODUCT_REGISTERED",
+    "dataHash": "936c68906f05f9fc570e5b29ea7f1e554c3f7921dfe98ecfe9aca37b98d1480e",
+    "previousHash": "18585479048fe636fe62ffeac5377fd34f394b32a9aeec52ff8ed648274b1ec5",
+    "blockNumber": 51,
+    "timestamp": "2026-11-28T14:49:22.193Z",
+    "simulated": true,
+    "details": {
+      "item": "Block Link Test 1"
+    }
+  },
+  {
+    "id": "blk-1795877362206-dn5scm",
+    "eventType": "RETAIL_UPDATE",
+    "dataHash": "68232e58d7f1383e7ba2cca596142462405e3dfbe3bd62683d7bcbcb404871ad",
+    "previousHash": "936c68906f05f9fc570e5b29ea7f1e554c3f7921dfe98ecfe9aca37b98d1480e",
+    "blockNumber": 52,
+    "timestamp": "2026-11-28T14:49:22.206Z",
+    "simulated": true,
+    "details": {
+      "item": "Block Link Test 2"
+    }
+  },
+  {
+    "id": "blk-1795877362341-qy0zci",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1795877362258-enwp3",
+    "dataHash": "f221e9855b33e2f6277b495294c2fe9b868525b239c187a78e8ad0cd9db2df45",
+    "previousHash": "68232e58d7f1383e7ba2cca596142462405e3dfbe3bd62683d7bcbcb404871ad",
+    "blockNumber": 53,
+    "timestamp": "2026-11-28T14:49:22.341Z",
+    "simulated": true,
+    "details": {
+      "manufacturerId": "usr-1795877357293-k0lrv",
+      "manufacturerName": "Global Audio Dynamics Ltd",
+      "productName": "XSS Test Product <script>alert(\"XSS\")</script><img src=x onerror=alert(1)>",
+      "sku": "XSS-TEST-99",
+      "batchId": "BATCH-XSS",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "blk-1795877362354-1lzx13",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1795877362258-enwp3",
+    "dataHash": "10d3bc95208170f8ceaa480d66d67dc5911e1ea2a8ee85c0a193eed473f496d1",
+    "previousHash": "f221e9855b33e2f6277b495294c2fe9b868525b239c187a78e8ad0cd9db2df45",
+    "blockNumber": 54,
+    "timestamp": "2026-11-28T14:49:22.354Z",
+    "simulated": true,
+    "details": {
+      "totalUnits": 1,
+      "batchId": "BATCH-XSS",
+      "firstSerial": "XSS-TEST-99-BATCH-XSS-0001",
+      "lastSerial": "XSS-TEST-99-BATCH-XSS-0001"
+    }
+  },
+  {
+    "id": "blk-1796312250653-96ycjh",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1796312250366-0pom0",
+    "dataHash": "ade408aaec757a20fbdc08671f6597cb9784099719b0ac0da0d1598bce950a48",
+    "previousHash": "10d3bc95208170f8ceaa480d66d67dc5911e1ea2a8ee85c0a193eed473f496d1",
+    "blockNumber": 55,
+    "timestamp": "2026-12-03T15:37:30.653Z",
+    "simulated": true,
+    "details": {
+      "manufacturerId": "usr-1795615415822-twvd",
+      "manufacturerName": "TechVault Electronics",
+      "productName": "nike",
+      "sku": "YHFGGF",
+      "batchId": "125",
+      "quantity": 5
+    }
+  },
+  {
+    "id": "blk-1796312250660-jq46w8",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1796312250366-0pom0",
+    "dataHash": "3351fdc85e76250e937285d02fb66c152b49eb5b96a91d1ade3043ac7ad1e6cf",
+    "previousHash": "ade408aaec757a20fbdc08671f6597cb9784099719b0ac0da0d1598bce950a48",
+    "blockNumber": 56,
+    "timestamp": "2026-12-03T15:37:30.660Z",
+    "simulated": true,
+    "details": {
+      "totalUnits": 5,
+      "batchId": "125",
+      "firstSerial": "YHFGGF-125-0001",
+      "lastSerial": "YHFGGF-125-0005"
+    }
+  },
+  {
+    "id": "blk-1796312462649-mh44wg",
+    "eventType": "RETAIL_UPDATE",
+    "unitId": "unit-1796312250507-3-to3q",
+    "productId": "prod-1796312250366-0pom0",
+    "dataHash": "a83b335187bef2fbef17974f59fff263077165e3c59eaca21c2bbe1f2b5058e6",
+    "previousHash": "3351fdc85e76250e937285d02fb66c152b49eb5b96a91d1ade3043ac7ad1e6cf",
+    "blockNumber": 57,
+    "timestamp": "2026-12-03T15:41:02.648Z",
+    "simulated": true,
+    "details": {
+      "retailerId": "usr-1795615415823-z8kn",
+      "retailerName": "QuickMart Electronics",
+      "shopName": "QuickMart Electronics",
+      "shopAddress": "Shop 7, Linking Road, Mumbai 400050",
+      "purchaseDate": "2026-12-03",
+      "sellingPrice": 565
+    }
+  },
+  {
+    "id": "blk-1796312534646-sig80t",
+    "eventType": "OWNERSHIP_CLAIMED",
+    "unitId": "unit-1796312250507-3-to3q",
+    "productId": "prod-1796312250366-0pom0",
+    "dataHash": "57e0751187745cbb9e28f13685b36a6509c70fa9e5fc84ca7ced5048fa9aa5df",
+    "previousHash": "a83b335187bef2fbef17974f59fff263077165e3c59eaca21c2bbe1f2b5058e6",
+    "blockNumber": 58,
+    "timestamp": "2026-12-03T15:42:14.646Z",
+    "simulated": true,
+    "details": {
+      "ownerId": "usr-1795615415824-fdjr",
+      "ownerName": "Riya Sharma",
+      "serialNumber": "YHFGGF-125-0003",
+      "timestamp": "2026-12-03T15:42:14.562Z"
+    }
+  },
+  {
+    "id": "blk-1796312613883-ltsigy",
+    "eventType": "OWNERSHIP_CLAIMED",
+    "unitId": "unit-1796312250470-2-main",
+    "productId": "prod-1796312250366-0pom0",
+    "dataHash": "6e894eaec279af98562635b82874762655689770e7ddd38a0012568f5e1cf24f",
+    "previousHash": "57e0751187745cbb9e28f13685b36a6509c70fa9e5fc84ca7ced5048fa9aa5df",
+    "blockNumber": 59,
+    "timestamp": "2026-12-03T15:43:33.881Z",
+    "simulated": true,
+    "details": {
+      "ownerId": "usr-1795615415825-npgd",
+      "ownerName": "Arjun Mehta",
+      "serialNumber": "YHFGGF-125-0002",
+      "timestamp": "2026-12-03T15:43:33.819Z"
+    }
+  },
+  {
+    "id": "blk-1796314296074-193mjy",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1796314295612-wr5oh",
+    "dataHash": "b7599fd86749106aa7b074aceba5860187995dc51f95833dc5b5cdb326480ae7",
+    "previousHash": "6e894eaec279af98562635b82874762655689770e7ddd38a0012568f5e1cf24f",
+    "blockNumber": 60,
+    "timestamp": "2026-12-03T16:11:36.073Z",
+    "simulated": true,
+    "details": {
+      "manufacturerId": "usr-1795615415822-twvd",
+      "manufacturerName": "TechVault Electronics",
+      "productName": "sparks",
+      "sku": "DHFH",
+      "batchId": "HTGFB",
+      "quantity": 5
+    }
+  },
+  {
+    "id": "blk-1796314296101-2d1405",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1796314295612-wr5oh",
+    "dataHash": "251d2cd99f583ea6cd8c3a05753381a0edf32810c300d42d46b1a0f61c2bfea1",
+    "previousHash": "b7599fd86749106aa7b074aceba5860187995dc51f95833dc5b5cdb326480ae7",
+    "blockNumber": 61,
+    "timestamp": "2026-12-03T16:11:36.101Z",
+    "simulated": true,
+    "details": {
+      "totalUnits": 5,
+      "batchId": "HTGFB",
+      "firstSerial": "DHFH-HTGFB-0001",
+      "lastSerial": "DHFH-HTGFB-0005"
+    }
+  },
+  {
+    "id": "blk-1796314399429-ph9la0",
+    "eventType": "RETAIL_UPDATE",
+    "unitId": "unit-1796314295793-2-57vu",
+    "productId": "prod-1796314295612-wr5oh",
+    "dataHash": "f6c7adb6cb6023c274da2f3d1e27190ef5b2a2c2d033d285b3e450b99950d23f",
+    "previousHash": "251d2cd99f583ea6cd8c3a05753381a0edf32810c300d42d46b1a0f61c2bfea1",
+    "blockNumber": 62,
+    "timestamp": "2026-12-03T16:13:19.428Z",
+    "simulated": true,
+    "details": {
+      "retailerId": "usr-1795615415823-z8kn",
+      "retailerName": "QuickMart Electronics",
+      "shopName": "QuickMart Electronics",
+      "shopAddress": "Shop 7, Linking Road, Mumbai 400050",
+      "purchaseDate": "2026-12-03",
+      "sellingPrice": 2500
+    }
+  },
+  {
+    "id": "blk-1796649299448-fbcp58",
+    "eventType": "RETAIL_UPDATE",
+    "unitId": "unit-1796314295635-1-4pqz",
+    "productId": "prod-1796314295612-wr5oh",
+    "dataHash": "12237b70b4475abe6b530b968acb02feb84ad6127f51c53373f6afa7b8e48e5c",
+    "previousHash": "f6c7adb6cb6023c274da2f3d1e27190ef5b2a2c2d033d285b3e450b99950d23f",
+    "blockNumber": 63,
+    "timestamp": "2026-12-07T13:14:59.447Z",
+    "simulated": true,
+    "details": {
+      "retailerId": "usr-1795615415823-z8kn",
+      "retailerName": "QuickMart Electronics",
+      "shopName": "QuickMart Electronics",
+      "shopAddress": "Shop 7, Linking Road, Mumbai 400050",
+      "purchaseDate": "2026-12-07",
+      "sellingPrice": 2000
+    }
+  },
+  {
+    "id": "blk-1796649415979-i6wesa",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1796649415013-dhc0k",
+    "dataHash": "ac47515eaf4dd2cc2a3a06b69d6de7efe2d7e0c772f1f9765c9df0c3efcf8b7d",
+    "previousHash": "12237b70b4475abe6b530b968acb02feb84ad6127f51c53373f6afa7b8e48e5c",
+    "blockNumber": 64,
+    "timestamp": "2026-12-07T13:16:55.978Z",
+    "simulated": true,
+    "details": {
+      "manufacturerId": "usr-1795615415822-twvd",
+      "manufacturerName": "TechVault Electronics",
+      "productName": "Tech",
+      "sku": "DCSD",
+      "batchId": "B125",
+      "quantity": 5
+    }
+  },
+  {
+    "id": "blk-1796649415996-kp623s",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1796649415013-dhc0k",
+    "dataHash": "aa8ae3460481f3f55cd47c9181a3b7797ce7bd18597e1dd869e1dd2ce37217ca",
+    "previousHash": "ac47515eaf4dd2cc2a3a06b69d6de7efe2d7e0c772f1f9765c9df0c3efcf8b7d",
+    "blockNumber": 65,
+    "timestamp": "2026-12-07T13:16:55.996Z",
+    "simulated": true,
+    "details": {
+      "totalUnits": 5,
+      "batchId": "B125",
+      "firstSerial": "DCSD-B125-0001",
+      "lastSerial": "DCSD-B125-0005"
+    }
+  },
+  {
+    "id": "blk-1796709324127-3q2ila",
+    "eventType": "PRODUCT_REGISTERED",
+    "productId": "prod-1796709323837-wotz1",
+    "dataHash": "45ceac93679d07871cc6742fe5bc3a1b2cc2d6384155eba38c3f5a87a85b40c0",
+    "previousHash": "aa8ae3460481f3f55cd47c9181a3b7797ce7bd18597e1dd869e1dd2ce37217ca",
+    "blockNumber": 66,
+    "timestamp": "2026-12-08T05:55:24.127Z",
+    "simulated": true,
+    "details": {
+      "manufacturerId": "usr-1795615415822-twvd",
+      "manufacturerName": "TechVault Electronics",
+      "productName": "sparks",
+      "sku": "6",
+      "batchId": "2",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "blk-1796709324133-pagd0q",
+    "eventType": "QR_GENERATED",
+    "productId": "prod-1796709323837-wotz1",
+    "dataHash": "4fa05610dbdf61c3b288c28735270f84425f6ac6433e5f67c53364d284ff5175",
+    "previousHash": "45ceac93679d07871cc6742fe5bc3a1b2cc2d6384155eba38c3f5a87a85b40c0",
+    "blockNumber": 67,
+    "timestamp": "2026-12-08T05:55:24.132Z",
+    "simulated": true,
+    "details": {
+      "totalUnits": 1,
+      "batchId": "2",
+      "firstSerial": "6-2-0001",
+      "lastSerial": "6-2-0001"
+    }
+  }
+]

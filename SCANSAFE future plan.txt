@@ -1,0 +1,697 @@
+# MASTER PROMPT – SCANSAFE
+## Secure Product Authentication, Counterfeit Detection & Digital Ownership Tracking Platform
+
+Act as a senior full-stack software engineer, cybersecurity engineer, system architect and UI/UX designer.
+
+I already have an existing project called **ScanSafe**. Your task is to inspect, improve and upgrade the existing project into a professional, secure, scalable and placement-level application.
+
+**IMPORTANT: Do not rebuild the project from scratch. First understand the existing source code, folder structure, database, APIs and implemented features. Preserve all working functionality. Improve the existing implementation without unnecessarily changing the technology stack.**
+
+---
+
+# 1. PROJECT OVERVIEW
+
+Project Name: ScanSafe
+
+Full Name: Secure Product Authentication, Counterfeit Detection and Digital Ownership Tracking System.
+
+ScanSafe is a web-based platform that helps customers verify product authenticity and track product ownership throughout its lifecycle.
+
+The system connects:
+
+1. Manufacturer
+2. Retailer
+3. Customer
+4. Administrator
+
+Every physical product should receive a unique digital identity and QR code.
+
+The platform should verify the QR code, validate cryptographic signatures, maintain product history, track ownership transfers and identify suspicious activities.
+
+The system should not simply generate QR codes. It should provide a complete product authentication and traceability solution.
+
+# 2. EXISTING TECHNOLOGY STACK
+
+Preserve and improve the existing stack.
+
+Frontend:
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+
+Backend:
+- Node.js
+- Next.js API routes or the existing backend architecture
+
+Database:
+- MongoDB
+- Mongoose
+
+Authentication:
+- JWT
+- Secure HttpOnly cookies
+- bcrypt or Argon2id password hashing
+- Role-Based Access Control
+
+Security:
+- HMAC-SHA256
+- Ed25519 digital signatures
+- Input validation
+- Rate limiting
+- Audit logging
+
+Additional technologies:
+- QR code generation
+- OpenCV
+- Python
+- Scikit-learn
+- Socket.IO
+- Docker
+- GitHub Actions
+
+Use additional technologies only when they have a meaningful purpose.
+
+# 3. USER ROLES
+
+Implement four roles with separate dashboards and permissions.
+
+## A. MANUFACTURER
+
+Features:
+- Manufacturer registration and login.
+- Company profile management.
+- Register new products.
+- Generate unique product IDs.
+- Generate individual QR codes.
+- Generate QR codes in bulk.
+- Add batch information.
+- Upload product images.
+- Add manufacturing date.
+- Add product serial numbers.
+- View registered products.
+- Manage product inventory.
+- Register products sent to retailers.
+- View product scan history.
+- Download QR codes as PDF or ZIP.
+- View suspicious activity alerts.
+
+Manufacturer must not be allowed to modify verified ownership history.
+
+## B. RETAILER
+
+Features:
+- Retailer registration and login.
+- Retailer profile management.
+- Scan manufacturer QR codes.
+- Verify incoming products.
+- Register received inventory.
+- Record purchase date.
+- Enter selling price.
+- Register customer sales.
+- View available stock.
+- View sold products.
+- View transaction history.
+- View authorized manufacturer information.
+- Report suspicious products.
+
+Retailers should not be allowed to modify manufacturer-issued product identities.
+
+## C. CUSTOMER
+
+Features:
+- Customer registration and login.
+- Product QR scanning using camera.
+- Public product verification without login.
+- Search product using Product ID.
+- View manufacturer details.
+- View retailer information.
+- View product manufacturing information.
+- Register initial ownership.
+- Request ownership transfer.
+- Accept ownership transfer.
+- View previous ownership history.
+- Report suspicious products.
+- View digital warranty details.
+- View product verification history.
+
+Ownership transfers must require confirmation from the receiving customer.
+
+## D. ADMINISTRATOR
+
+Features:
+- Secure administrator login.
+- Dashboard analytics.
+- Manage manufacturers.
+- Manage retailers.
+- Manage customers.
+- Approve or reject registrations.
+- View all registered products.
+- Monitor QR scans.
+- Detect suspicious activities.
+- View fraud alerts.
+- Suspend fraudulent accounts.
+- Review reported products.
+- View audit logs.
+- Generate analytics reports.
+
+Only administrators should access administrative functions.
+
+# 4. QR CODE AUTHENTICATION SYSTEM
+
+This is one of the most important modules.
+
+Implement a secure QR authentication mechanism.
+
+When a manufacturer registers a product:
+
+1. Generate a unique Product ID.
+2. Generate a unique QR token identifier.
+3. Create a canonical product identity payload.
+4. Sign the payload using Ed25519 or HMAC-SHA256.
+5. Store the signed product record.
+6. Generate a QR code containing a secure verification URL and signed token.
+
+When a customer scans the QR:
+
+1. Extract the product identifier and signature.
+2. Send verification request to backend.
+3. Verify the cryptographic signature.
+4. Check whether the QR is revoked.
+5. Check product registration.
+6. Check manufacturer registration.
+7. Check retailer and ownership records.
+8. Check suspicious scan history.
+9. Return a structured verification result.
+
+Verification statuses:
+
+- VERIFIED
+- INVALID_SIGNATURE
+- PRODUCT_NOT_FOUND
+- REVOKED_QR
+- SUSPICIOUS_ACTIVITY
+- REQUIRES_REVIEW
+
+Never expose private signing keys to the frontend.
+
+Use key versioning and secure key storage.
+
+Important: QR signatures prevent data modification but do not prevent copying of a valid QR code. Design additional product-specific physical authentication mechanisms such as tamper-evident labels or optional secure NFC tags.
+
+# 5. PRODUCT OWNERSHIP TRACKING
+
+Implement a complete ownership lifecycle.
+
+Example:
+
+Manufacturer → Retailer → Customer A → Customer B → Customer C.
+
+Each product should maintain:
+
+- Product ID.
+- Current owner.
+- Previous owner.
+- Transfer date.
+- Transfer status.
+- Transaction reference.
+- Ownership verification status.
+
+Ownership transfer workflow:
+
+1. Existing owner initiates transfer.
+2. New owner receives request.
+3. New owner accepts transfer.
+4. Backend verifies both users.
+5. Verify current ownership.
+6. Update ownership record atomically.
+7. Append ownership history event.
+8. Notify both users.
+
+Prevent unauthorized ownership changes.
+
+Do not delete historical ownership records.
+
+Use database transactions where appropriate.
+
+# 6. ADVANCED FRAUD DETECTION
+
+Develop a separate module called ScanSafe Risk Engine.
+
+It should analyze:
+
+- Repeated QR scans.
+- Unusual scanning frequency.
+- Suspicious geographical patterns.
+- Invalid QR signatures.
+- Revoked QR codes.
+- Unauthorized retailers.
+- Duplicate product registration.
+- Unexpected ownership changes.
+- Suspicious transaction patterns.
+
+Implement rule-based detection first.
+
+Then introduce machine learning using:
+
+- Isolation Forest for anomaly detection.
+- Random Forest for classification when labeled data is available.
+- DBSCAN for geographical clustering where appropriate.
+
+Use Python, Scikit-learn and FastAPI if a separate ML service is justified.
+
+Generate a risk score from 0 to 100.
+
+Display:
+- Risk score.
+- Risk classification.
+- Reasons for the alert.
+- Recommended verification action.
+
+Do not automatically declare a product counterfeit based only on unusual scan activity.
+
+Separate QR integrity, product registration status and physical counterfeit risk.
+
+# 7. IMAGE-BASED DUPLICATE DETECTION
+
+Implement an optional image similarity module.
+
+Features:
+- Upload product images.
+- Store product image references.
+- Generate image fingerprints.
+- Compare uploaded images with registered products.
+- Identify possible duplicate images.
+- Return similarity scores.
+- Flag suspicious matches.
+
+Suggested technologies:
+- Python.
+- OpenCV.
+- Perceptual Hashing.
+- CLIP embeddings.
+- FAISS for similarity search.
+
+Use this as supporting evidence, not as final proof of counterfeiting.
+
+# 8. DIGITAL PRODUCT PASSPORT
+
+Every product should have a digital product record.
+
+Display:
+- Product identity.
+- Manufacturer information.
+- Model and serial number.
+- Batch number.
+- Manufacturing date.
+- Retailer information.
+- Warranty information.
+- Ownership history.
+- Repair history, if available.
+- Product recall information, if available.
+- Verification history.
+
+Make the digital product passport accessible through QR scanning.
+
+Do not expose private customer information publicly.
+
+# 9. NFC AUTHENTICATION (OPTIONAL)
+
+Design the architecture to support NFC-based verification in the future.
+
+If hardware is available:
+- Read NFC product identifiers.
+- Verify secure tag responses.
+- Compare tag identity with the backend record.
+- Flag copied or invalid identifiers.
+
+Do not simulate successful NFC authentication when actual NFC hardware is unavailable.
+
+# 10. DATABASE DESIGN
+
+Use MongoDB and Mongoose.
+
+Create properly structured schemas and relationships for:
+
+1. Users
+2. Manufacturers
+3. Retailers
+4. Products
+5. QR Codes
+6. Inventory
+7. Retailer Transactions
+8. Ownership History
+9. Scan Logs
+10. Fraud Alerts
+11. Audit Logs
+12. Warranty Records
+13. Product Images
+14. Ownership Transfer Requests
+
+Requirements:
+- Unique product IDs.
+- Unique serial numbers where applicable.
+- Proper database indexes.
+- Schema validation.
+- Referential consistency.
+- Transaction-safe ownership updates.
+- Timestamps.
+- Appropriate access restrictions.
+
+Never store passwords in plain text.
+
+# 11. ADMIN DASHBOARD
+
+Create a professional dashboard containing:
+
+- Total registered products.
+- Verified products.
+- Suspicious products.
+- Total QR scans.
+- Duplicate scan alerts.
+- Active manufacturers.
+- Active retailers.
+- Registered customers.
+- Ownership transfers.
+- Recent suspicious activities.
+
+Include:
+- Charts.
+- Search and filtering.
+- Pagination.
+- Date filters.
+- Alert management.
+- User management.
+
+# 12. NOTIFICATION SYSTEM
+
+Implement notifications for:
+
+- Product verification failures.
+- Suspicious QR scans.
+- Ownership transfer requests.
+- Ownership transfer approval.
+- New product registration.
+- Product recall notifications.
+- Fraud alerts.
+
+Use Socket.IO for real-time updates where useful.
+
+Email notifications can be implemented using a suitable email provider.
+
+# 13. SECURITY REQUIREMENTS
+
+Implement:
+
+- Secure password hashing.
+- JWT authentication.
+- HttpOnly cookies.
+- Role-Based Access Control.
+- Backend authorization.
+- Request validation.
+- Rate limiting.
+- Secure error handling.
+- CORS configuration.
+- Environment variable protection.
+- Audit logging.
+- Secure file upload validation.
+- Protection against unauthorized API access.
+- Prevention of NoSQL injection.
+- Ownership transfer validation.
+
+Follow OWASP security recommendations.
+
+Do not expose secrets, database credentials, private signing keys or sensitive customer data.
+
+# 14. UI/UX DESIGN
+
+Maintain and improve the existing ScanSafe branding.
+
+Design requirements:
+
+- Professional modern interface.
+- Black, dark grey and yellow accent theme.
+- Light and dark mode.
+- Responsive design.
+- Clean typography.
+- Smooth transitions.
+- Modern dashboard cards.
+- Consistent spacing.
+- Professional tables.
+- Search and filter controls.
+- Loading indicators.
+- Error and success notifications.
+- Empty states.
+- Confirmation dialogs.
+
+Create separate dashboards for each role.
+
+The home page should clearly introduce ScanSafe and provide:
+- Login.
+- Register.
+- Verify Product.
+
+The public verification page must work without requiring login.
+
+Avoid unnecessary animations and clutter.
+
+# 15. API DEVELOPMENT
+
+Organize APIs into logical modules:
+
+Authentication:
+- Register.
+- Login.
+- Logout.
+- Refresh token.
+- Profile.
+
+Manufacturer:
+- Register product.
+- View products.
+- Generate QR.
+- Manage inventory.
+
+Retailer:
+- Receive product.
+- Register sale.
+- View inventory.
+
+Customer:
+- Verify product.
+- Register ownership.
+- Request transfer.
+- Accept transfer.
+- View history.
+
+Admin:
+- Manage users.
+- Approve registrations.
+- View alerts.
+- Manage products.
+- View analytics.
+
+Security:
+- Verify QR signature.
+- Log scans.
+- Generate risk score.
+- Revoke QR.
+
+Use proper HTTP status codes, request validation and consistent API response structures.
+
+# 16. TESTING
+
+Implement:
+
+- Authentication tests.
+- Role authorization tests.
+- Product registration tests.
+- QR generation tests.
+- QR signature verification tests.
+- Invalid QR tests.
+- Duplicate scan tests.
+- Ownership transfer tests.
+- API integration tests.
+- Database tests.
+- Frontend component tests.
+
+Use:
+- Jest or Vitest.
+- Supertest.
+- Postman.
+- Playwright for end-to-end testing.
+
+Test both successful and failed scenarios.
+
+# 17. DEPLOYMENT AND DEVOPS
+
+Prepare the application for real-world demonstration.
+
+Implement:
+- Docker configuration.
+- Environment configuration.
+- GitHub repository structure.
+- GitHub Actions CI/CD.
+- Frontend deployment.
+- Backend deployment.
+- MongoDB Atlas integration.
+- Cloud image storage.
+- Error monitoring.
+
+Create a README with:
+- Project introduction.
+- Problem statement.
+- Features.
+- Technology stack.
+- Architecture diagram.
+- Installation instructions.
+- Environment variables.
+- API documentation.
+- Screenshots.
+- Testing instructions.
+- Deployment instructions.
+
+# 18. IMPORTANT DEVELOPMENT RULES
+
+Follow these rules throughout development.
+
+1. First inspect my existing project completely.
+2. Identify implemented features and incomplete features.
+3. Do not delete working code without a valid reason.
+4. Do not recreate the project from scratch.
+5. Do not unnecessarily change frameworks.
+6. Do not add technologies just for the sake of using them.
+7. Use modular and reusable code.
+8. Maintain proper folder organization.
+9. Write clean TypeScript and Python code.
+10. Add error handling.
+11. Avoid hardcoded secrets.
+12. Never use fake data in actual production verification.
+13. Do not claim a security check succeeded unless it actually ran.
+14. Keep the existing project functional after every modification.
+15. Test each major feature before proceeding.
+
+# 19. DEVELOPMENT EXECUTION PLAN
+
+Do not attempt to implement the entire project in one operation.
+
+Work in the following phases.
+
+PHASE 1: Existing project analysis.
+- Inspect folder structure.
+- Inspect package.json.
+- Inspect existing components.
+- Inspect APIs.
+- Inspect database.
+- Identify completed features.
+- Identify missing features.
+- Prepare an upgrade plan.
+
+PHASE 2: Database integration.
+- Configure MongoDB.
+- Create schemas.
+- Implement database operations.
+- Migrate existing JSON data where applicable.
+
+PHASE 3: Authentication and authorization.
+- Secure login.
+- Registration.
+- Password hashing.
+- Role-based permissions.
+- Session management.
+
+PHASE 4: Manufacturer module.
+- Product registration.
+- Unique product IDs.
+- QR generation.
+- Bulk generation.
+
+PHASE 5: Retailer module.
+- Product receiving.
+- Stock management.
+- Sales registration.
+
+PHASE 6: Customer module.
+- Public verification.
+- Ownership registration.
+- Ownership transfers.
+- Product history.
+
+PHASE 7: Security enhancement.
+- Digital signatures.
+- QR verification.
+- Duplicate scan detection.
+- Audit logging.
+- Rate limiting.
+
+PHASE 8: Advanced features.
+- Risk engine.
+- Image similarity.
+- Digital Product Passport.
+- Real-time notifications.
+- Optional NFC and blockchain integration.
+
+PHASE 9: Admin dashboard.
+- Analytics.
+- User management.
+- Product monitoring.
+- Fraud alerts.
+
+PHASE 10: Testing and deployment.
+- Unit tests.
+- Integration tests.
+- Security testing.
+- Docker.
+- CI/CD.
+- Live deployment.
+
+# 20. HOW YOU MUST WORK WITH ME
+
+I am developing this project using VS Code.
+
+I want you to guide me step by step.
+
+For each phase:
+
+1. Explain what we are going to implement.
+2. Inspect existing files before editing.
+3. Tell me which files need changes.
+4. Provide complete working code for required changes.
+5. Give exact terminal commands.
+6. Explain how to run the application.
+7. Explain how to test the feature.
+8. Wait for my confirmation before moving to the next phase.
+
+Do not give me all implementation steps at once.
+
+Start with PHASE 1: Analyze my existing ScanSafe project.
+
+Your first response should ask me to provide the project folder or share its existing folder structure and important files.
+
+Do not start writing replacement code before inspecting the project.
+
+# FINAL GOAL
+
+Transform my existing ScanSafe project into a professional, secure and deployable product authentication platform that demonstrates:
+
+- Full-stack development.
+- Database design.
+- API development.
+- Cryptography.
+- Cybersecurity.
+- Role-based access control.
+- QR authentication.
+- Ownership tracking.
+- Fraud detection.
+- Machine learning.
+- Cloud deployment.
+- Software testing.
+
+The final project should be suitable for:
+- Final-year engineering project demonstrations.
+- Technical interviews.
+- Resume and GitHub portfolio.
+- Internship applications.
+- Potential real-world product development.
+
+Prioritize actual working functionality, security, code quality and a clear technical explanation over unnecessary complexity.

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "usr-1794839015513-e6t17",
+    "fullName": "Apex Tech Audio Ltd",
+    "email": "mfg_unit_1794839015392@apextech.com",
+    "passwordHash": "$2a$10$HunzTEHUArzHhDU9TlIvCOSGmmRaJbqN0LoSEXEC8ub.IbmUzgo.S",
+    "role": "manufacturer",
+    "createdAt": "2026-11-16T14:23:35.513Z"
+  },
+  {
+    "id": "usr-1794925095837-eomu3",
+    "fullName": "Global Audio Dynamics Ltd",
+    "email": "mfg_1794925095708@audio-dynamics.com",
+    "passwordHash": "$2a$10$CArzkycjj6jvMSu2ttOVj.DjAHVuiF8XEi.PXQy9X8KLKJnL.Qtx.",
+    "role": "manufacturer",
+    "createdAt": "2026-11-17T14:18:15.838Z"
+  },
+  {
+    "id": "usr-1794925096161-8f02n",
+    "fullName": "Central Electronics Hub",
+    "email": "retailer_1794925095982@centralhub.com",
+    "passwordHash": "$2a$10$wveL.tOAB8MegsVLG25dO.hJutzZuZ46sXKGL8tTkc0MfYIOtFr0q",
+    "role": "retailer",
+    "shopName": "Central Electronics Retail Emporium",
+    "phone": "+91 98765 43210",
+    "shopAddress": "Unit 44, Tech Commercial Center, Metro City",
+    "createdAt": "2026-11-17T14:18:16.161Z"
+  },
+  {
+    "id": "usr-1794925096336-35enm",
+    "fullName": "Alice Walker",
+    "email": "alice_1794925096174@customer.com",
+    "passwordHash": "$2a$10$PL4e7oGZMBn5pgD6pbuU4uai80ZumukpI7eCq0een8yVDgeie3Y9.",
+    "role": "customer",
+    "createdAt": "2026-11-17T14:18:16.336Z"
+  },
+  {
+    "id": "usr-1794925096475-b8ys8",
+    "fullName": "Bob Martinez",
+    "email": "bob_1794925096174@customer.com",
+    "passwordHash": "$2a$10$LZie6WToNwQ90.YOBuXtnuxVyCVKwjuM.ToirCCiGcYjAscs06pJi",
+    "role": "customer",
+    "createdAt": "2026-11-17T14:18:16.475Z"
+  },
+  {
+    "id": "usr-1794925096625-pyep8",
+    "fullName": "Carol Danvers",
+    "email": "carol_1794925096174@customer.com",
+    "passwordHash": "$2a$10$GM.ZwA9P07FuNMoldK5IMegDIa5OvAcIkIaw8gIcKYcRWD7LSeOQe",
+    "role": "customer",
+    "createdAt": "2026-11-17T14:18:16.625Z"
+  }
+]

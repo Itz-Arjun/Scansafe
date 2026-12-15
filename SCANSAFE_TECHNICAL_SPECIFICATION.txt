@@ -1,0 +1,340 @@
+================================================================================
+                    SCANSAFE — COMPLETE TECHNICAL SPECIFICATION
+     QR-Based Product Authentication, Traceability and Ownership Management
+================================================================================
+
+TABLE OF CONTENTS:
+1. TECHNOLOGIES & PROGRAMMING LANGUAGES USED
+2. ARCHITECTURAL PATTERN & DESIGN PRINCIPLES
+3. UNIQUE DUAL-MODE SCANNER MODULE (CAMERA + FILE EXPLORER)
+4. COMPLETE API ROUTE DIRECTORY (12 ENDPOINTS)
+5. SECURITY ARCHITECTURE & CIPHERS (ZERO AI / MACHINE LEARNING)
+6. COMPLETE FILE & FOLDER STRUCTURE EXPLAINED
+7. USE CASES & REAL-WORLD USER FLOWS
+8. RUNTIME ENVIRONMENT, PORT CONFIGURATION & PERSISTENCE
+
+================================================================================
+1. TECHNOLOGIES & PROGRAMMING LANGUAGES USED
+================================================================================
+
+A. CORE PROGRAMMING LANGUAGES:
+   - TypeScript 5.4.2: Enforces compile-time type safety across all frontend
+     components, backend route handlers, API payloads, and database records.
+   - JavaScript (Node.js ES2022 / CommonJS): Used in build tasks, test scripts,
+     and background validation engines.
+   - CSS3 (Vanilla + Custom Properties): Pure CSS custom properties (variables)
+     supporting dual themes (Graphite Dark & Warm Cream Light) with modern
+     Glassmorphism (backdrop-filter: blur), zero heavy external CSS frameworks.
+   - HTML5: Semantic tags, Canvas API, video capture stream element, and
+     file reader APIs.
+
+B. FRONTEND FRAMEWORK & RUNTIME:
+   - Next.js 14.2.35 (Pages Router): Delivers serverless API endpoints, hybrid
+     Static Site Generation (SSG), and client-side page routing.
+   - React 18.2.0: Component-based reactive user interface with hooks
+     (useState, useEffect, useRef).
+   - Lucide React (v0.344.0): Clean, lightweight SVG icon package used for
+     role indicators, security badges, and timeline nodes.
+
+C. BACKEND & CRYPTOGRAPHY LIBRARIES:
+   - Node.js Built-in `crypto`: Used for deterministic HMAC-SHA256 signature
+     generation, SHA-256 blockchain hashing, and crypto.timingSafeEqual().
+   - bcryptjs (v2.4.3): Industry-standard password hashing with salt rounds = 10.
+   - jsonwebtoken (v9.0.2): Signs and verifies HS256 authentication tokens.
+   - cookie (v0.6.0): Encapsulates secure httpOnly session cookies.
+   - qrcode (v1.5.3): Generates high-density visual QR matrices as Base64 PNGs.
+   - html5-qrcode (v2.3.8): Camera viewfinder stream decoding and client-side
+     image file QR extraction.
+   - jszip (v3.10.1): In-memory archive creation for bulk QR code downloads.
+   - ethers.js (v6.11.1): Optional Web3 provider library for Ethereum/Polygon
+     on-chain transaction broadcasts.
+
+================================================================================
+2. ARCHITECTURAL PATTERN & DESIGN PRINCIPLES
+================================================================================
+
+- ZERO AI / ZERO MACHINE LEARNING COMPLIANCE:
+  ScanSafe strictly avoids nondeterministic AI/ML models. Product authentication
+  is 100% deterministic and mathematically verifiable through HMAC signatures.
+
+- REPOSITORY PATTERN (DATA ACCESS LAYER):
+  All operations to the data store pass through typed repository abstractions
+  (`UserRepository`, `ProductRepository`, `QRItemRepository`, etc.). This
+  decouples storage mechanism from business logic, making future migrations to
+  PostgreSQL / MongoDB seamless without altering API route handlers.
+
+- ATOMIC DISK WRITE INTEGRITY:
+  To eliminate partial writes or corrupted files during simultaneous operations,
+  ScanSafe writes updates to temporary files (`.tmp`) first, then commits them
+  using the operating system's atomic `renameSync` mechanism.
+
+- ROLE-BASED ACCESS CONTROL (RBAC):
+  Centralized authentication guard (`requireRole()`) ensures callers possess
+  authorized JWT session claims before accessing sensitive API endpoints.
+
+================================================================================
+3. UNIQUE DUAL-MODE SCANNER MODULE (CAMERA + FILE EXPLORER)
+================================================================================
+
+Component Path: `components/QRScannerModal.tsx`
+
+Traditional web QR scanners only allow live webcam feeds. ScanSafe implements a
+unique dual-modality scanner suitable for all real-world scenarios:
+
+A. MODE 1 — LIVE VIDEO CAMERA SCANNING:
+   - Utilizes `navigator.mediaDevices.getUserMedia` via `Html5Qrcode`.
+   - Automatically prioritizes the rear environment camera (`facingMode: 'environment'`)
+     on mobile devices.
+   - Renders a 250x250 viewfinder box at 10 frames per second (fps).
+   - On valid QR detection, immediately pauses the video stream, cleans up camera
+     hardware locks, and passes the decoded cryptographic token to verification.
+
+B. MODE 2 — FILE EXPLORER & DRAG-AND-DROP IMAGE DECODER:
+   - Allows users without webcams (or testing on desktop laptops) to upload
+     screenshots, photo attachments, or downloaded QR PNG/JPEG/WEBP images.
+   - Features a dropzone with native drag-and-drop event listeners (`onDragOver`,
+     `onDrop`) and a "Browse Image from File Explorer" file picker input.
+   - Internally invokes `Html5Qrcode.scanFile(file, true)` directly in memory
+     without uploading private images to any third-party server.
+   - Styled with theme-adaptive green accents and accessible progress states.
+
+================================================================================
+4. COMPLETE API ROUTE DIRECTORY (12 ENDPOINTS)
+================================================================================
+
+1. POST /api/auth/register
+   - Role: Public
+   - Description: Registers new Manufacturers, Retailers, or Customers. Hashes
+     password with bcrypt (10 rounds). Enforces shop details for retailers.
+
+2. POST /api/auth/login
+   - Role: Public
+   - Description: Validates credentials, checks role matching, creates an HS256
+     JWT, and sets an httpOnly session cookie (`scansafe_token`, 7-day expiry).
+
+3. GET /api/auth/me
+   - Role: Authenticated (Any Role)
+   - Description: Reads session cookie, decodes JWT, and returns user profile.
+
+4. POST /api/auth/logout
+   - Role: Authenticated (Any Role)
+   - Description: Clears authentication session cookie with maxAge=0.
+
+5. GET /api/manufacturer/products
+   - Role: Manufacturer Only
+   - Description: Retrieves all products owned by the authenticated manufacturer
+     with search, category, and batch filters, including all child unit arrays.
+
+6. POST /api/manufacturer/products
+   - Role: Manufacturer Only
+   - Description: Registers product catalog item. Generates 1 to 500 physical
+     units, creates HMAC-signed QR tokens, generates Base64 PNGs, and writes
+     `PRODUCT_REGISTERED` and `QR_GENERATED` blockchain events.
+
+7. GET /api/manufacturer/download-bulk
+   - Role: Manufacturer Only
+   - Description: Compiles all unit QR codes of a product into an in-memory ZIP
+     archive with `jszip` and streams it as `[Product_SKU]_[Batch]_QR_Codes.zip`.
+
+8. GET /api/manufacturer/alerts
+   - Role: Manufacturer Only
+   - Description: Returns heuristic fraud events and suspicious scan activity
+     flagged for the manufacturer's products.
+
+9. POST /api/retailer/scan
+   - Role: Retailer Only
+   - Description: Validates QR cryptographic signature, checks unit status,
+     logs scan telemetry, and returns verified manufacturer provenance.
+
+10. GET & POST /api/retailer/transaction
+    - Role: Retailer Only
+    - Description: GET returns stocked inventory history. POST registers stock
+      receipt date, purchase cost, retail selling price, and advances unit
+      status to 'in_retail'. Appends `RETAIL_UPDATE` blockchain block.
+
+11. GET /api/customer/products
+    - Role: Customer Only
+    - Description: Returns all products in the customer's vault, computes active
+      official warranty expiration date, and returns chronological transfer chain.
+
+12. POST /api/customer/verify-and-claim
+    - Role: Customer Only
+    - Description: Verifies QR authenticity and registers initial ownership.
+      Records `OWNERSHIP_CLAIMED` on the blockchain audit ledger.
+
+13. GET & POST /api/customer/transfer
+    - Role: Customer Only
+    - Description: Safely shifts product ownership from current customer to
+      recipient customer email. Validates caller is current owner. Appends
+      `OWNERSHIP_TRANSFERRED` on the blockchain ledger.
+
+14. POST /api/verify
+    - Role: Public / Guest (No Login Required)
+    - Description: Public product authentication engine. Validates cryptographic
+      HMAC, evaluates fraud heuristics, masks customer PII for privacy, and
+      returns 3-stage supply-chain lifecycle provenance.
+
+================================================================================
+5. SECURITY ARCHITECTURE & CIPHERS (ZERO AI / MACHINE LEARNING)
+================================================================================
+
+A. DETERMINISTIC HMAC-SHA256 SIGNATURE ENGINE (`lib/crypto.ts`):
+   - Token Format:
+     base64url(Payload_JSON) + '.' + HMAC_SHA256(Payload_Base64, Secret_Key)
+   - Payload Structure:
+     { unitId, productId, serialNumber, batchId, createdAt }
+   - Side-Channel Timing Defense:
+     Verification uses `crypto.timingSafeEqual()` over raw byte buffers to
+     prevent timing attacks that exploit string comparison execution times.
+
+B. BCRYPT PASSWORD HASHING (`lib/auth.ts`):
+   - Every password is processed with `bcrypt.genSalt(10)` before storage.
+   - Plaintext passwords are never logged, stored, or exposed in API outputs.
+
+C. HTTPONLY JWT SESSION COOKIES:
+   - JWT tokens are signed using HS256 with 7-day expiration.
+   - Stored in browser `httpOnly` cookies with `SameSite=lax` attribute to
+     prevent Cross-Site Scripting (XSS) cookie theft.
+
+D. HEURISTIC ANOMALY & FRAUD DETECTION (`lib/fraudDetection.ts`):
+   - Burst Scan Detection: Flags warnings if an individual unit exceeds 6 scans
+     within a 3-minute window (detects automated bot scraping or photocopy leaks).
+   - Geographic Anomaly Detection: Detects if the same QR token is scanned across
+     3+ distinct geographical locations within 30 minutes.
+   - Multi-IP Anomaly Detection: Identifies scans originating from 4+ distinct
+     external IP addresses within 10 minutes.
+
+E. IMMUTABLE BLOCKCHAIN HASH-CHAIN LEDGER (`lib/blockchain.ts`):
+   - Every state change logs an immutable block containing:
+     { id, eventType, dataHash, previousHash, blockNumber, timestamp, details }
+   - Linking Rule: Block[N].previousHash === Block[N-1].dataHash.
+   - Genesis block anchors with 64 zeros. Any tampering with past blocks breaks
+     cryptographic validation across all subsequent blocks.
+
+F. CONSUMER PRIVACY SHIELDING (PII MASKING):
+   - When products are queried via public verification, private customer details
+     (email, phone, user IDs) are strictly masked to "Registered Customer (Privacy
+     Protected)" to safeguard buyer identity.
+
+================================================================================
+6. COMPLETE FILE & FOLDER STRUCTURE EXPLAINED
+================================================================================
+
+d:\practice\sacnsafe\
+│
+├── components/                     # Reusable React UI Components
+│   ├── Layout.tsx                  # Base layout wrapper (Navbar + Main + Footer)
+│   ├── LifecycleTimeline.tsx       # Visual 3-stage supply chain timeline
+│   ├── Navbar.tsx                  # Navigation bar with theme toggle & auth links
+│   └── QRScannerModal.tsx          # Dual-mode scanner (Live Camera + File Explorer)
+│
+├── lib/                            # Core Backend & Business Logic
+│   ├── auth.ts                     # Password hashing, JWT signing & requireRole()
+│   ├── blockchain.ts               # Local hash-chain & optional ethers.js bridge
+│   ├── crypto.ts                   # HMAC-SHA256 signature generator & verifier
+│   ├── db.ts                       # Repository data access layer with atomic writes
+│   ├── fraudDetection.ts           # Anomaly heuristics (burst, geo, multi-IP)
+│   └── rateLimit.ts                # Sliding-window IP rate limiter
+│
+├── pages/                          # Next.js Pages Router (Views & Endpoints)
+│   ├── _app.tsx                    # Next.js App root wrapping globals.css
+│   ├── index.tsx                   # Homepage (60/40 hero, features, public CTAs)
+│   ├── login.tsx                   # Unified login/register with role selector
+│   ├── verify.tsx                  # Public verification page with scanner & timeline
+│   │
+│   ├── manufacturer/
+│   │   └── index.tsx               # Manufacturer dashboard (register, batches, ZIP)
+│   │
+│   ├── retailer/
+│   │   └── index.tsx               # Retailer dashboard (stocking, distribution ledger)
+│   │
+│   ├── customer/
+│   │   └── index.tsx               # Customer dashboard (Vault, warranty, transfers)
+│   │
+│   └── api/                        # Serverless Backend API Handlers
+│       ├── auth/                   # [login.ts, logout.ts, me.ts, register.ts]
+│       ├── manufacturer/           # [products.ts, download-bulk.ts, alerts.ts]
+│       ├── retailer/               # [scan.ts, transaction.ts]
+│       ├── customer/               # [products.ts, verify-and-claim.ts, transfer.ts]
+│       └── verify.ts               # Public authentication & timeline API
+│
+├── data/                           # Persistent JSON Document Store
+│   ├── users.json                  # User accounts with bcrypt password hashes
+│   ├── products.json               # Master product catalog items
+│   ├── qr_items.json               # Individual physical units & signed QR tokens
+│   ├── retail_transactions.json    # Retail stocking records & prices
+│   ├── ownership_records.json      # Append-only customer custody chains
+│   ├── blockchain_ledger.json      # Cryptographic block hash-chain
+│   └── scan_logs.json              # Historical scan telemetry for fraud analysis
+│
+├── scripts/                        # Utility & Testing CLI Tools
+│   ├── full_qa_suite.js            # 48-test automated QA validation suite
+│   ├── seed_demo_data.js           # 2-set demo seeder (TechVault & NovaBrand)
+│   ├── audit_data_integrity.js     # Relational constraint & foreign key validator
+│   ├── validate_all.js             # Hash-chain and HMAC verification script
+│   ├── generate_guide_pdf.py       # Non-technical PDF guide generator
+│   └── generate_tech_pdf.py        # Technical architecture PDF generator
+│
+├── styles/
+│   └── globals.css                 # Market-ready Glassmorphic CSS variables
+│
+├── types/
+│   └── index.ts                    # TypeScript data contracts & interface schemas
+│
+├── .env.local                      # Local environment secrets (JWT & QR secrets)
+├── DEMO_CREDENTIALS.md             # Quick reference credentials for demo day
+├── package.json                    # Dependency manifest and scripts
+├── run.bat                         # One-click Windows launch script
+└── tsconfig.json                   # Strict TypeScript compiler configuration
+
+================================================================================
+7. USE CASES & REAL-WORLD USER FLOWS
+================================================================================
+
+FLOW 1: PRODUCT CREATION (MANUFACTURER)
+   1. Manufacturer logs in (e.g. admin@techvault.com).
+   2. Submits product name, category, SKU, batch ID, warranty months, and quantity (e.g. 50 units).
+   3. Backend generates 50 unique unit records with cryptographically signed QR tokens.
+   4. Manufacturer clicks "Download Bulk QR ZIP" to receive packaged PNG stickers for packaging.
+
+FLOW 2: RETAIL INVENTORY CHECK-IN (RETAILER)
+   1. Retail store receives carton of physical goods.
+   2. Store manager logs in (e.g. store@quickmart.in) and opens scanner (camera or file upload).
+   3. Scans a unit QR code to verify factory authenticity.
+   4. Fills in stock receipt date, purchase cost, and selling price.
+   5. Unit status transitions from 'manufactured' to 'in_retail'.
+
+FLOW 3: CONSUMER AUTHENTICATION (PUBLIC / GUEST)
+   1. Any shopper in a retail store points their phone camera at the box QR code.
+   2. The public verification page confirms genuine manufacturer provenance.
+   3. Confirms the retailer stocking date without requiring any app installation or sign-in.
+
+FLOW 4: OWNERSHIP REGISTRATION & WARRANTY (CUSTOMER)
+   1. Customer purchases the item and logs into their account (e.g. riya.sharma@gmail.com).
+   2. Scans the QR code and clicks "Register Ownership Now".
+   3. Product is stored in the Customer Ownership Vault, computing active warranty coverage.
+
+FLOW 5: SAFE SECOND-HAND TRANSFER (CUSTOMER-TO-CUSTOMER)
+   1. Customer resells or gifts the physical item to another user (e.g. arjun.mehta@gmail.com).
+   2. Previous owner enters recipient's email in their dashboard and confirms transfer.
+   3. Ownership moves to Arjun's vault. Historical chain permanently logs:
+      [Factory] -> [QuickMart Retail] -> [Riya Sharma] -> [Arjun Mehta].
+
+================================================================================
+8. RUNTIME ENVIRONMENT, PORT CONFIGURATION & PERSISTENCE
+================================================================================
+
+- Default Server Port:
+  Runs on port 3000 by default (http://localhost:3000).
+- Launch Commands:
+  - Development Server : npm run dev
+  - Production Build   : npm run build
+  - Production Start   : npm run start
+  - Automated QA Suite : node scripts/full_qa_suite.js
+  - Data Seeder        : node scripts/seed_demo_data.js
+- State Persistence:
+  Stored persistently in `data/*.json`. Data survives process termination and
+  server reboots with zero loss.
+================================================================================
+                    END OF TECHNICAL SPECIFICATION FILE
+================================================================================
